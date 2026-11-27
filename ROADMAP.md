@@ -473,7 +473,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 1.2 Database local
 - [x] 1.3 Khởi tạo API
 - [x] 1.4 Khởi tạo Web
-- [ ] 1.5 Khởi tạo Admin
+- [x] 1.5 Khởi tạo Admin
 
 **Phase 2 – Models**
 - [ ] 2.1 Các model
