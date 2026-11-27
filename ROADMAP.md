@@ -476,8 +476,8 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 1.5 Khởi tạo Admin
 
 **Phase 2 – Models**
-- [ ] 2.1 Các model
-- [ ] 2.2 Cấu trúc section trang chủ
+- [x] 2.1 Các model
+- [x] 2.2 Cấu trúc section trang chủ
 
 **Phase 3 – API**
 - [ ] 3.1 Nền tảng
