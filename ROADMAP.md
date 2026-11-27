@@ -471,7 +471,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 **Phase 1 – Khởi tạo**
 - [x] 1.1 Khung repo
 - [x] 1.2 Database local
-- [ ] 1.3 Khởi tạo API
+- [x] 1.3 Khởi tạo API
 - [ ] 1.4 Khởi tạo Web
 - [ ] 1.5 Khởi tạo Admin
 
