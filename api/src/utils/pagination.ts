@@ -16,8 +16,10 @@ export function parsePaging(page: unknown, limit: unknown, maxLimit = 100) {
   return { page: p, limit: l };
 }
 
-export async function paginate<T>(
-  model: Model<T>,
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function paginate<T = any>(
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  model: Model<any>,
   filter: FilterQuery<T> = {},
   opts: PaginateOptions = {},
 ): Promise<{ items: T[]; meta: PageMeta }> {

@@ -1,0 +1,93 @@
+@api = http://localhost:4000/api
+@token = {{login.response.body.data.token}}
+
+### Health
+GET {{api}}/health
+
+### ---------- PUBLIC ----------
+### Settings + menu
+GET {{api}}/settings
+
+### Trang chủ
+GET {{api}}/home
+
+### Danh mục (cây) / phẳng / 1 danh mục
+GET {{api}}/categories
+###
+GET {{api}}/categories?flat=true
+###
+GET {{api}}/categories/thanh-khu-tinh-dien
+
+### Sản phẩm: lọc / sắp xếp / phân trang
+GET {{api}}/products?page=1&limit=12&sort=newest
+###
+GET {{api}}/products?category=thanh-khu-tinh-dien&brand=eltech-engineers&featured=true&q=thanh&sort=popular
+
+### Chi tiết sản phẩm
+GET {{api}}/products/thanh-tam-xa-a1
+
+### Autocomplete (không dấu)
+GET {{api}}/search?q=quat ion
+
+### Trang tĩnh
+GET {{api}}/pages/gioi-thieu
+
+### Ứng dụng / FAQ
+GET {{api}}/applications
+###
+GET {{api}}/faqs?group=home
+
+### Review
+GET {{api}}/products/thanh-tam-xa-a1/reviews
+###
+POST {{api}}/products/thanh-tam-xa-a1/reviews
+Content-Type: application/json
+
+{ "rating": 5, "content": "Sản phẩm tốt", "name": "Nguyễn An", "email": "an@example.com" }
+
+### Gửi lead (báo giá)
+POST {{api}}/leads
+Content-Type: application/json
+
+{
+  "type": "quote",
+  "fullName": "Nguyễn Văn A",
+  "phone": "0902602202",
+  "email": "a@example.com",
+  "company": "Công ty ABC",
+  "interest": "Thanh khử tĩnh điện",
+  "message": "Cần báo giá",
+  "sourceUrl": "http://localhost:3000/san-pham/thanh-tam-xa-a1/",
+  "productSlug": "thanh-tam-xa-a1",
+  "website": ""
+}
+
+### Sitemap data / Redirects
+GET {{api}}/sitemap-data
+###
+GET {{api}}/redirects
+
+### ---------- AUTH ----------
+# @name login
+POST {{api}}/auth/login
+Content-Type: application/json
+
+{ "email": "admin@example.com", "password": "change-me" }
+
+###
+GET {{api}}/auth/me
+Authorization: Bearer {{token}}
+
+###
+PUT {{api}}/auth/change-password
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "currentPassword": "change-me", "newPassword": "new-password-123" }
+
+###
+POST {{api}}/auth/logout
+
+### Users (admin)
+GET {{api}}/admin/users
+Authorization: Bearer {{token}}
