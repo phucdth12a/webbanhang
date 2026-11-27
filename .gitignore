@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+.next/
+out/
+uploads/
+coverage/
+*.log
+.DS_Store
+.vscode/
+.idea/
