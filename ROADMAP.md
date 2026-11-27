@@ -480,7 +480,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 2.2 Cấu trúc section trang chủ
 
 **Phase 3 – API**
-- [ ] 3.1 Nền tảng
+- [x] 3.1 Nền tảng
 - [ ] 3.2 Auth & User
 - [ ] 3.3 Public API
 - [ ] 3.4 Admin API

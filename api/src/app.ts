@@ -5,7 +5,9 @@ import morgan from 'morgan';
 import compression from 'compression';
 import cookieParser from 'cookie-parser';
 import { env } from './config/env.js';
+import path from 'node:path';
 import { isDbConnected } from './config/db.js';
+import { errorHandler, notFoundHandler } from './middlewares/error.js';
 
 export const app = express();
 
@@ -20,6 +22,10 @@ app.get('/api/health', (_req, res) => {
   res.json({ status: 'ok', db: isDbConnected() ? 'connected' : 'disconnected' });
 });
 
-app.use((_req, res) => {
-  res.status(404).json({ success: false, error: { code: 'NOT_FOUND', message: 'Not found' } });
-});
+app.use(
+  '/uploads',
+  express.static(path.resolve(env.UPLOAD_DIR), { maxAge: '30d', immutable: true }),
+);
+
+app.use(notFoundHandler);
+app.use(errorHandler);
