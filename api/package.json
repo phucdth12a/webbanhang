@@ -7,7 +7,8 @@
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
     "lint": "eslint src",
-    "test": "vitest run"
+    "test": "vitest run",
+    "create-admin": "tsx src/seed/createAdmin.ts"
   },
   "type": "module",
   "dependencies": {
