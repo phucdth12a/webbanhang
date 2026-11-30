@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Thiết Bị & Giải Pháp Khử Tĩnh Điện Công Nghiệp Toàn Diện",
+    "badge": "Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn · Fraser Anti-Static (UK)",
+    "description": "Nhập khẩu & phân phối chính hãng thanh khử tĩnh điện thông minh 24VDC, quạt ion làm sạch linh kiện, dao hơi khí nén và máy đo tĩnh điện chuẩn quốc tế.",
+    "image": "images/upload-1541134232452.png",
+    "buttons": [
+      {
+        "label": "Nhận Báo Giá Ngay",
+        "url": "/bao-gia/",
+        "style": "primary"
+      },
+      {
+        "label": "Xem Danh Mục Sản Phẩm",
+        "url": "/cua-hang/",
+        "style": "outline"
+      }
+    ],
+    "order": 0,
+    "isActive": true
+  },
+  {
+    "title": "Thanh Khử Tĩnh Điện Tầm Xa NEO & Tầm Ngắn Fraser",
+    "badge": "Chính Hãng 100% · Nhập Khẩu Trực Tiếp",
+    "description": "Dòng thanh thông minh NEO tầm xa lên đến 1.500mm, thanh 3024 nhỏ gọn khử triệt để điện tích tốc độ cao trên dây chuyền in ống đồng, cuộn màng và bao bì.",
+    "image": "images/upload-1541134242373.png",
+    "buttons": [
+      {
+        "label": "Nhận Báo Giá Ngay",
+        "url": "/bao-gia/",
+        "style": "primary"
+      },
+      {
+        "label": "Xem Thanh Khử Tĩnh Điện",
+        "url": "/danh-muc-san-pham/thanh-khu-tinh-dien/",
+        "style": "outline"
+      }
+    ],
+    "order": 1,
+    "isActive": true
+  },
+  {
+    "title": "Tư Vấn Khắc Phục Sự Cố Tĩnh Điện Dây Chuyền 24/7",
+    "badge": "Khảo Sát Thực Tế · Đo Đạc Tận Nơi",
+    "description": "Đội ngũ kỹ sư giàu kinh nghiệm trực tiếp đo đạc điện trường tĩnh điện tại nhà máy, tìm nguyên nhân phát sinh và đề xuất giải pháp lắp đặt tối ưu chi phí.",
+    "image": "images/upload-1541134253377.png",
+    "buttons": [
+      {
+        "label": "Đặt Lịch Khảo Sát",
+        "url": "/bao-gia/",
+        "style": "primary"
+      },
+      {
+        "label": "Hotline Tư Vấn: 0902 602 202",
+        "url": "tel:0902602202",
+        "style": "outline"
+      }
+    ],
+    "order": 2,
+    "isActive": true
+  },
+  {
+    "title": "Bảo Hành Chính Hãng & Hỗ Trợ Kỹ Thuật Trọn Đời",
+    "badge": "Hàng Sẵn Kho TP.HCM · Giao Hàng Toàn Quốc",
+    "description": "Cung cấp thiết bị an toàn chống cháy nổ ATEX, quạt thổi ion phòng sạch, hệ thống nạp điện tạm thời IML cùng linh phụ kiện thay thế chính hãng.",
+    "image": "images/upload-1541134263788.png",
+    "buttons": [
+      {
+        "label": "Nhận Báo Giá Ngay",
+        "url": "/bao-gia/",
+        "style": "primary"
+      },
+      {
+        "label": "Xem Toàn Bộ 62+ Sản Phẩm",
+        "url": "/cua-hang/",
+        "style": "outline"
+      }
+    ],
+    "order": 3,
+    "isActive": true
+  }
+]

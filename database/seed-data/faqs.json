@@ -1,0 +1,44 @@
+[
+  {
+    "question": "Tĩnh điện sinh ra trong quá trình sản xuất như thế nào?",
+    "answer": "<p>Tĩnh điện phát sinh chủ yếu do hiện tượng ma sát, tiếp xúc và phân tách giữa hai bề mặt vật liệu cách điện (như màng nhựa, giấy, vải sợi, cao su). Khi dây chuyền chạy ở tốc độ cao, điện tích tĩnh điện tích lũy nhanh chóng lên đến hàng chục kilovolt (kV), gây ra hiện tượng hút bụi bẩn, hút màng, kẹt máy và nguy cơ phát sinh tia lửa điện gây cháy nổ.</p>",
+    "group": "home",
+    "order": 0,
+    "isActive": true
+  },
+  {
+    "question": "Thanh khử tĩnh điện hoạt động theo nguyên lý gì?",
+    "answer": "<p>Thanh khử tĩnh điện sử dụng các đầu phát cực nhọn (emitter pins) để tạo ra điện trường ion hóa mạnh trong không khí xung quanh, sinh ra lượng lớn ion dương (+) và ion âm (-). Bề mặt vật liệu nhiễm điện tích nào sẽ hút các ion trái dấu về phía mình để trung hòa hoàn toàn, đưa điện thế bề mặt về mức an toàn 0V.</p>",
+    "group": "home",
+    "order": 1,
+    "isActive": true
+  },
+  {
+    "question": "Khi nào nên sử dụng thanh khử tĩnh điện tầm xa (NEO series)?",
+    "answer": "<p>Thanh khử tĩnh điện tầm xa thông minh (như NEO 12, NEO 20, NEO 30) được thiết kế tích hợp nguồn 24VDC có phạm vi khử hiệu quả từ 100mm đến 1.500mm. Đây là lựa chọn hoàn hảo cho các vị trí thay đổi đường kính cuộn màng (như trục thu/xả cuộn), máy chia cuộn, máy dệt hoặc những vị trí máy móc không thể lắp đặt thiết bị khử ở cự ly sát bề mặt vật liệu.</p>",
+    "group": "home",
+    "order": 2,
+    "isActive": true
+  },
+  {
+    "question": "Môi trường in ống đồng có dung môi dễ cháy thì dùng thiết bị gì?",
+    "answer": "<p>Trong khu vực nguy hiểm có dung môi bay hơi (Zone 1, Zone 2), bắt buộc phải sử dụng các thiết bị đạt chứng nhận phòng chống cháy nổ ATEX / EX như thanh khử tĩnh điện Fraser EX 1250 và máy đo tĩnh điện EX 715. Các thiết bị này được chứng nhận an toàn chống tia lửa điện trong môi trường khí quyển dễ cháy nổ.</p>",
+    "group": "home",
+    "order": 3,
+    "isActive": true
+  },
+  {
+    "question": "Phú Nguyễn có hỗ trợ khảo sát và đo đạc tĩnh điện tại nhà máy không?",
+    "answer": "<p>Có. Chúng tôi sở hữu đầy đủ thiết bị đo kiểm hiện đại (máy đo tĩnh điện trường 715/EX715, máy đo điện trở bề mặt 740). Đội ngũ kỹ sư Phú Nguyễn luôn sẵn sàng khảo sát thực tế tại nhà máy của quý khách, đo đạc mức điện áp tĩnh điện thực tế và đề xuất cấu hình giải pháp tối ưu nhất cho từng vị trí máy móc.</p>",
+    "group": "home",
+    "order": 4,
+    "isActive": true
+  },
+  {
+    "question": "Chính sách bảo hành và giao hàng của Phú Nguyễn như thế nào?",
+    "answer": "<p>Tất cả sản phẩm đều được cam kết 100% chính hãng, có nguồn gốc rõ ràng, bảo hành tiêu chuẩn từ 12 đến 24 tháng. Chúng tôi hỗ trợ giao hàng nhanh toàn quốc, miễn phí giao hàng tại khu vực TP. Hồ Chí Minh và luôn có đội ngũ kỹ thuật hỗ trợ 24/7 qua Hotline/Zalo 0902 602 202.</p>",
+    "group": "home",
+    "order": 5,
+    "isActive": true
+  }
+]

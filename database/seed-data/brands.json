@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Fraser Anti-Static",
+    "slug": "fraser",
+    "country": "Anh (UK)",
+    "description": "Fraser Anti-Static Techniques – thiết bị khử tĩnh điện công nghiệp.",
+    "showOnHome": false
+  },
+  {
+    "name": "Eltech Engineers",
+    "slug": "eltech-engineers",
+    "country": "Ấn Độ",
+    "description": "Eltech Engineers Pvt. Ltd. – thiết bị xử lý Corona, Plasma và khử tĩnh điện chống giật.",
+    "showOnHome": true
+  }
+]

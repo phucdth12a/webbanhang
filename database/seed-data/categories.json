@@ -1,0 +1,159 @@
+[
+  {
+    "name": "Thanh Khử Tĩnh Điện",
+    "slug": "thanh-khu-tinh-dien",
+    "description": "Các dòng thanh khử tĩnh điện công nghiệp 24VDC, thông minh tầm xa NEO series, thanh khử tầm ngắn và thanh khử thổi khí.",
+    "image": "images/upload-1541431195187.jpg",
+    "parent": null,
+    "order": 0,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "Tầm xa NEO 12/20/30 & tầm ngắn 3024L",
+    "seo": {
+      "metaTitle": "Thanh Khử Tĩnh Điện - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Các dòng thanh khử tĩnh điện công nghiệp 24VDC, thông minh tầm xa NEO series, thanh khử tầm ngắn và thanh khử thổi khí.",
+      "ogImage": "images/upload-1541431195187.jpg"
+    }
+  },
+  {
+    "name": "Quạt & Khí Nén Khử Tĩnh Điện",
+    "slug": "quat-khi-nen-khu-tinh-dien",
+    "description": "Quạt thổi ion, dao hơi ion hóa và súng khí khử tĩnh điện, làm sạch bụi bẩn trên linh kiện và bề mặt sản phẩm.",
+    "image": "images/upload-1542075687546.jpg",
+    "parent": null,
+    "order": 1,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "Quạt 2010/2052, dao hơi & súng 4125",
+    "seo": {
+      "metaTitle": "Quạt & Khí Nén Khử Tĩnh Điện - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Quạt thổi ion, dao hơi ion hóa và súng khí khử tĩnh điện, làm sạch bụi bẩn trên linh kiện và bề mặt sản phẩm.",
+      "ogImage": "images/upload-1542075687546.jpg"
+    }
+  },
+  {
+    "name": "Thiết Bị Khử Tĩnh Điện Chống Cháy Nổ (ATEX)",
+    "slug": "thiet-bi-khu-tinh-dien-chay-no",
+    "description": "Thiết bị khử tĩnh điện và máy đo đạt chứng nhận an toàn phòng chống cháy nổ ATEX cho môi trường dung môi, in ống đồng, phòng pha sơn.",
+    "image": "images/upload-1541227473991.jpg",
+    "parent": null,
+    "order": 2,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "Thanh EX 1250, máy đo EX 715",
+    "seo": {
+      "metaTitle": "Thiết Bị Khử Tĩnh Điện Chống Cháy Nổ (ATEX) - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Thiết bị khử tĩnh điện và máy đo đạt chứng nhận an toàn phòng chống cháy nổ ATEX cho môi trường dung môi, in ống đồng, phòng pha sơn.",
+      "ogImage": "images/upload-1541227473991.jpg"
+    }
+  },
+  {
+    "name": "Thiết Bị Đo & Kiểm Tra Tĩnh Điện",
+    "slug": "thiet-bi-do-tinh-dien",
+    "description": "Máy đo tĩnh điện cầm tay 715, EX715, máy đo điện trở bề mặt 740, thiết bị kiểm tra hoạt động thanh khử tĩnh điện 720.",
+    "image": "images/upload-1543416431772.jpg",
+    "parent": null,
+    "order": 3,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "Máy đo 715, đo điện trở 740",
+    "seo": {
+      "metaTitle": "Thiết Bị Đo & Kiểm Tra Tĩnh Điện - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Máy đo tĩnh điện cầm tay 715, EX715, máy đo điện trở bề mặt 740, thiết bị kiểm tra hoạt động thanh khử tĩnh điện 720.",
+      "ogImage": "images/upload-1543416431772.jpg"
+    }
+  },
+  {
+    "name": "Sản Phẩm Tự Ion Hóa",
+    "slug": "san-pham-tu-ion-hoa",
+    "description": "Dây đồng khử tĩnh điện Tinsel 801, dây sợi dẫn điện 850/850E, chổi than khử tĩnh điện 101/201/660 không cần nguồn điện.",
+    "image": "images/upload-1542208857771.jpg",
+    "parent": null,
+    "order": 4,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "Dây đồng Tinsel 801, dây dẫn 850",
+    "seo": {
+      "metaTitle": "Sản Phẩm Tự Ion Hóa - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Dây đồng khử tĩnh điện Tinsel 801, dây sợi dẫn điện 850/850E, chổi than khử tĩnh điện 101/201/660 không cần nguồn điện.",
+      "ogImage": "images/upload-1542208857771.jpg"
+    }
+  },
+  {
+    "name": "Hệ Thống Nạp Điện Tạm Thời",
+    "slug": "he-thong-nap-dien-tam-thoi",
+    "description": "Bộ phát tĩnh điện Ionfix, 7333, 7360 và thanh phát điện cực nạp tĩnh điện dính tạm thời trong ép khuôn IML, đóng gói màng ghép.",
+    "image": "images/upload-1543407823694.jpg",
+    "parent": null,
+    "order": 5,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "Máy phát Ionfix, 7333/7360",
+    "seo": {
+      "metaTitle": "Hệ Thống Nạp Điện Tạm Thời - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Bộ phát tĩnh điện Ionfix, 7333, 7360 và thanh phát điện cực nạp tĩnh điện dính tạm thời trong ép khuôn IML, đóng gói màng ghép.",
+      "ogImage": "images/upload-1543407823694.jpg"
+    }
+  },
+  {
+    "name": "Nguồn Cung Cấp Cao Áp & Phụ Kiện",
+    "slug": "nguon-cung-cap-cao-ap",
+    "description": "Bộ nguồn cao áp HP50, HP80, EXHP50, cáp nối cao áp và phụ kiện lắp đặt chính hãng.",
+    "image": "images/upload-1543322985086.jpg",
+    "parent": null,
+    "order": 6,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "Bộ nguồn HP50, HP80, cáp cao áp",
+    "seo": {
+      "metaTitle": "Nguồn Cung Cấp Cao Áp & Phụ Kiện - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Bộ nguồn cao áp HP50, HP80, EXHP50, cáp nối cao áp và phụ kiện lắp đặt chính hãng.",
+      "ogImage": "images/upload-1543322985086.jpg"
+    }
+  },
+  {
+    "name": "Giải Pháp & Ứng Dụng Khử Tĩnh Điện",
+    "slug": "ung-dung-khu-tinh-dien",
+    "description": "",
+    "image": "images/upload-1545708007705.jpg",
+    "parent": null,
+    "order": 7,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "In ấn, bao bì, nhựa, phòng sạch",
+    "seo": {
+      "metaTitle": "Ứng Dụng & Giải Pháp - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Trang chủ › Ứng Dụng & Giải Pháp",
+      "ogImage": "images/upload-1545708007705.jpg"
+    }
+  },
+  {
+    "name": "Thiết Bị Xử Lý Bề Mặt Corona & Plasma",
+    "slug": "thiet-bi-xu-ly-corona-plasma",
+    "description": "Hệ thống máy xử lý bề mặt Corona và Plasma Eltech chuyên dụng trong in ấn, bao bì, tráng màng, ép phun và gia công công nghiệp.",
+    "image": "images/may-corona-eltech-thuc-te.jpg",
+    "parent": null,
+    "order": 8,
+    "isActive": true,
+    "showOnHome": true,
+    "homeSummary": "Máy xử lý Corona & Plasma tăng sức căng bề mặt màng film, bao bì, nhựa kỹ thuật.",
+    "seo": {
+      "metaTitle": "Thiết Bị Xử Lý Bề Mặt Corona & Plasma - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Hệ thống máy xử lý bề mặt Corona và Plasma Eltech chuyên dụng trong in ấn, bao bì, tráng màng, ép phun và gia công công nghiệp."
+    }
+  },
+  {
+    "name": "Thiết Bị Eltech (Corona - Plasma - Khử Tĩnh Điện)",
+    "slug": "thiet-bi-eltech",
+    "description": "Các dòng sản phẩm chính hãng từ Eltech Engineers: Máy xử lý bề mặt Corona, Plasma và thanh khử tĩnh điện chống giật Model 305 kèm nguồn cao áp Model 335.",
+    "image": "images/bo-nguon-cao-ap-eltech-335-7kv-thuc-te.jpg",
+    "parent": null,
+    "order": 107,
+    "isActive": true,
+    "showOnHome": false,
+    "seo": {
+      "metaTitle": "Thiết Bị Eltech (Corona - Plasma - Khử Tĩnh Điện) - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
+      "metaDescription": "Các dòng sản phẩm chính hãng từ Eltech Engineers: Máy xử lý bề mặt Corona, Plasma và thanh khử tĩnh điện chống giật Model 305 kèm nguồn cao áp Model 335."
+    }
+  }
+]

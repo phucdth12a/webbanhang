@@ -1,0 +1,153 @@
+[
+  {
+    "key": "hero",
+    "type": "hero_slider",
+    "order": 1,
+    "isActive": true,
+    "data": {
+      "autoplayMs": 6000
+    }
+  },
+  {
+    "key": "intro",
+    "type": "intro",
+    "order": 2,
+    "isActive": true,
+    "data": {
+      "html": "<div class=\"row\" id=\"row-1008045594\">\n\t<div id=\"col-2022243425\" class=\"col small-12 large-12\">\n\t\t\t\t<div class=\"col-inner text-center\">\n<p class=\"rn-intro\"><strong>Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn</strong> tự hào là đối tác tin cậy của hàng trăm nhà máy sản xuất trên toàn quốc. Chúng tôi chuyên nhập khẩu, phân phối và cung cấp giải pháp kỹ thuật chuyên sâu về các thiết bị khử tĩnh điện công nghiệp chính hãng: từ thanh ion hóa thông minh 24VDC, quạt ion làm sạch linh kiện, dao hơi khử tĩnh điện màng film, đến các dòng máy đo tĩnh điện chuẩn quốc tế và thiết bị phòng chống cháy nổ ATEX. Cam kết hàng chính hãng 100%, tư vấn khảo sát tận tâm, đồng hành cùng sự phát triển bền vững của quý khách hàng.</p>\n\t\t</div>\n\t\t\t\t\t</div>\n</div>"
+    }
+  },
+  {
+    "key": "categories",
+    "type": "category_grid",
+    "order": 3,
+    "isActive": true,
+    "title": "Hệ thống thiết bị khử tĩnh điện chủ lực",
+    "subtitle": "Đầy đủ các dòng thiết bị đáp ứng mọi yêu cầu khắt khe trong sản xuất công nghiệp.",
+    "data": {
+      "kicker": "DANH MỤC SẢN PHẨM",
+      "limit": 10
+    }
+  },
+  {
+    "key": "cta",
+    "type": "cta_band",
+    "order": 4,
+    "isActive": true,
+    "data": {
+      "title": "HỖ TRỢ KHẢO SÁT & ĐO ĐẠC HIỆN TRƯỜNG 24/7",
+      "subtitle": "Bạn Cần Tư Vấn Khắc Phục Tĩnh Điện Cho Dây Chuyền?",
+      "description": "Kỹ sư Phú Nguyễn sẽ mang máy đo chuyên dụng đến đo đạc trực tiếp và đề xuất cấu hình thiết bị tối ưu chi phí nhất.",
+      "image": "images/upload-1541134253377.png",
+      "buttons": [
+        {
+          "label": "HOTLINE / ZALO: 0902 602 202",
+          "url": "tel:0902602202",
+          "style": "white"
+        },
+        {
+          "label": "GỬI YÊU CẦU TƯ VẤN",
+          "url": "/lien-he/",
+          "style": "outline"
+        }
+      ]
+    },
+    "title": "HỖ TRỢ KHẢO SÁT & ĐO ĐẠC HIỆN TRƯỜNG 24/7",
+    "subtitle": "Bạn Cần Tư Vấn Khắc Phục Tĩnh Điện Cho Dây Chuyền?"
+  },
+  {
+    "key": "featured",
+    "type": "featured_products",
+    "order": 5,
+    "isActive": true,
+    "title": "Thiết bị khử tĩnh điện bán chạy nhất",
+    "subtitle": "Được tin dùng hàng đầu tại các nhà máy bao bì, in ấn, ép nhựa và phòng sạch trên toàn quốc.",
+    "data": {
+      "kicker": "SẢN PHẨM TIÊU BIỂU",
+      "limit": 8,
+      "buttonLabel": "Xem tất cả",
+      "buttonUrl": "/cua-hang/",
+      "featuredSlugs": [
+        "7333-static-generator",
+        "thanh-khu-tinh-dien-1250-air-ab",
+        "khu-tinh-dien-trong-dong-goi-bao-bi",
+        "may-xu-ly-plasma-ho-quang-khi-quyen-eltech-plasma-arc",
+        "thiet-bi-khu-tinh-dien-tam-xa",
+        "thanh-khu-tinh-dien-1100-series",
+        "ung-dung-trong-bao-goi-in-nhan",
+        "nguon-cung-cap-hp50-f"
+      ]
+    }
+  },
+  {
+    "key": "brand",
+    "type": "brand_block",
+    "order": 6,
+    "isActive": true,
+    "title": "Thiết bị xử lý Corona, Plasma & Khử tĩnh điện Eltech",
+    "subtitle": "Giải pháp xử lý bề mặt tăng độ bám dính mực in và thanh khử tĩnh điện chống giật an toàn hàng đầu thế giới.",
+    "data": {
+      "kicker": "THƯƠNG HIỆU ELTECH ENGINEERS (ẤN ĐỘ)",
+      "brandSlug": "eltech-engineers",
+      "limit": 5,
+      "productSlugs": [
+        "may-xu-ly-be-mat-corona-eltech",
+        "may-xu-ly-be-mat-plasma-eltech",
+        "thanh-khu-tinh-dien-chong-giat-eltech-305",
+        "bo-nguon-cao-ap-khu-tinh-dien-eltech-335",
+        "bo-thanh-khu-tinh-dien-chong-giat-eltech-305-nguon-335"
+      ]
+    }
+  },
+  {
+    "key": "applications",
+    "type": "applications",
+    "order": 7,
+    "isActive": true,
+    "title": "Giải Pháp Khử Tĩnh Điện Theo Ngành Nghề",
+    "subtitle": "Tư vấn cấu hình chuyên biệt đáp ứng đặc thù công nghệ của từng ngành sản xuất.",
+    "data": {
+      "kicker": "ỨNG DỤNG THỰC TẾ",
+      "limit": 6,
+      "items": [
+        {
+          "title": "Ngành In & Bao Bì",
+          "summary": "Loại bỏ hiện tượng “mực gai”, mực nhòe, tia lửa điện do ma sát màng nhựa, giấy trong in flexo, in ống đồng tốc độ cao. Giúp cuộn màng phẳng đều, đẹp mắt."
+        },
+        {
+          "title": "Ngành Ép Nhựa & Khuôn Mẫu",
+          "summary": "Khử sạch điện tích sinh ra khi tách khuôn, ngăn ngừa bụi bẩn bám dính vào bề mặt chi tiết nhựa quang học, nắp chai, vỏ thiết bị trước công đoạn sơn và in ấn."
+        },
+        {
+          "title": "Phòng Sạch & Điện Tử",
+          "summary": "Bảo vệ linh kiện bán dẫn, bo mạch vi điện tử ESD nhạy cảm. Cung cấp quạt ion hóa cho bàn thao tác, tủ cách ly và giải pháp tăng cường cho buồng thổi khí Air Shower."
+        },
+        {
+          "title": "Thu Cuộn – Xả Cuộn – Chia Cuộn",
+          "summary": "Khi chia cuộn màng BOPP, PE, màng nhôm ở tốc độ cao, tĩnh điện tích lũy hàng chục kV. Thanh khử NEO khoảng cách xa giúp triệt tiêu hoàn toàn điện tích bề mặt."
+        },
+        {
+          "title": "Đóng Gói – Dán Nhãn – IML",
+          "summary": "Chống hiện tượng nhãn bị lệch, nhăn, kẹt máy đóng gói. Kết hợp hệ thống nạp tĩnh điện tạm thời cố định nhãn IML trong lòng khuôn ép nhựa chính xác tuyệt đối."
+        },
+        {
+          "title": "Ngành Dệt May & Sợi Tổng Hợp",
+          "summary": "Ngăn chặn hiện tượng xơ sợi bung xòe, rối sợi khi kéo sợi, dệt vải. Bảo vệ công nhân vận hành không bị phóng điện giật gây gián đoạn sản xuất."
+        }
+      ]
+    }
+  },
+  {
+    "key": "faq",
+    "type": "faq",
+    "order": 8,
+    "isActive": true,
+    "title": "Câu hỏi thường gặp về khử tĩnh điện",
+    "subtitle": "",
+    "data": {
+      "kicker": "FAQ",
+      "group": "home",
+      "limit": 5
+    }
+  }
+]
