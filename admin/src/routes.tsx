@@ -1,6 +1,44 @@
 import { createBrowserRouter } from 'react-router-dom';
+import ProtectedRoute from './auth/ProtectedRoute';
 import AdminLayout from './layouts/AdminLayout';
+import Dashboard from './pages/Dashboard';
+import Login from './pages/Login';
+import Placeholder from './pages/Placeholder';
+
+const ph = (title: string) => <Placeholder title={title} />;
 
 export const router = createBrowserRouter([
-  { path: '/', element: <AdminLayout />, children: [] },
+  { path: '/login', element: <Login /> },
+  {
+    element: <ProtectedRoute />,
+    children: [
+      {
+        element: <AdminLayout />,
+        children: [
+          { index: true, element: <Dashboard /> },
+          { path: 'products', element: ph('Sản phẩm') },
+          { path: 'products/new', element: ph('Thêm sản phẩm') },
+          { path: 'products/:id/edit', element: ph('Sửa sản phẩm') },
+          { path: 'categories', element: ph('Danh mục') },
+          { path: 'brands', element: ph('Thương hiệu') },
+          { path: 'home/banners', element: ph('Banner / Slider') },
+          { path: 'home/sections', element: ph('Sections trang chủ') },
+          { path: 'pages', element: ph('Trang tĩnh') },
+          { path: 'applications', element: ph('Ứng dụng & Giải pháp') },
+          { path: 'faqs', element: ph('FAQ') },
+          { path: 'leads', element: ph('Khách hàng liên hệ') },
+          { path: 'reviews', element: ph('Đánh giá') },
+          { path: 'media', element: ph('Thư viện ảnh') },
+          { path: 'menus', element: ph('Menu') },
+          { path: 'settings', element: ph('Cài đặt') },
+          { path: 'redirects', element: ph('Redirect') },
+          {
+            element: <ProtectedRoute role="admin" />,
+            children: [{ path: 'users', element: ph('Người dùng') }],
+          },
+          { path: '*', element: ph('Không tìm thấy trang') },
+        ],
+      },
+    ],
+  },
 ]);

@@ -502,7 +502,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 5.9 SEO & hiệu năng
 
 **Phase 6 – Admin**
-- [ ] 6.1 Nền tảng Admin
+- [x] 6.1 Nền tảng Admin
 - [ ] 6.2 Dashboard
 - [ ] 6.3 Sản phẩm
 - [ ] 6.4 Danh mục & Thương hiệu
