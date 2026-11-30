@@ -35,3 +35,14 @@ export const useBrandSlugOptions = () => {
   const { raw, loading } = useOptions('/admin/brands', (b) => b.name);
   return { options: raw.map((b: any) => ({ value: b.slug, label: b.name })), loading };
 };
+
+/** Sản phẩm theo _id (tối đa 100). */
+export function useProductIdOptions() {
+  const q = useQuery({
+    queryKey: ['/admin/products', 'id-options'],
+    queryFn: async () => (await apiList('/admin/products', { limit: 100 })).data,
+    staleTime: 60_000,
+  });
+  const options: Option[] = (q.data ?? []).map((r: any) => ({ value: r._id, label: r.name }));
+  return { options, loading: q.isLoading };
+}

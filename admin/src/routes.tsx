@@ -1,12 +1,15 @@
 import { createBrowserRouter } from 'react-router-dom';
 import ProtectedRoute from './auth/ProtectedRoute';
 import AdminLayout from './layouts/AdminLayout';
+import Applications from './pages/Applications';
 import Brands from './pages/Brands';
 import Categories from './pages/Categories';
+import Faqs from './pages/Faqs';
 import HomeBanners from './pages/HomeBanners';
 import HomeSections from './pages/HomeSections';
 import Dashboard from './pages/Dashboard';
 import Login from './pages/Login';
+import StaticPages from './pages/StaticPages';
 import Placeholder from './pages/Placeholder';
 import ProductForm from './pages/products/ProductForm';
 import ProductList from './pages/products/ProductList';
@@ -29,9 +32,9 @@ export const router = createBrowserRouter([
           { path: 'brands', element: <Brands /> },
           { path: 'home/banners', element: <HomeBanners /> },
           { path: 'home/sections', element: <HomeSections /> },
-          { path: 'pages', element: ph('Trang tĩnh') },
-          { path: 'applications', element: ph('Ứng dụng & Giải pháp') },
-          { path: 'faqs', element: ph('FAQ') },
+          { path: 'pages', element: <StaticPages /> },
+          { path: 'applications', element: <Applications /> },
+          { path: 'faqs', element: <Faqs /> },
           { path: 'leads', element: ph('Khách hàng liên hệ') },
           { path: 'reviews', element: ph('Đánh giá') },
           { path: 'media', element: ph('Thư viện ảnh') },
