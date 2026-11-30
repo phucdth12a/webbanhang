@@ -17,7 +17,7 @@ interface Props {
   initialValues?: Record<string, any>;
   /** Chuyển dữ liệu từ API -> giá trị form / từ form -> body gửi API */
   toForm?: (record: any) => any;
-  toBody?: (values: any) => any;
+  toBody?: (values: any, record?: any) => any;
   createLabel?: string;
   searchPlaceholder?: string;
   drawerWidth?: number;
@@ -39,6 +39,7 @@ interface Props {
   pagination?: boolean;
   expandAll?: boolean;
   onSaved?: () => void;
+  headerExtra?: ReactNode;
 }
 
 /** Trang CRUD chuẩn: bảng + drawer thêm/sửa + xoá + (tuỳ chọn) bật tắt, sắp xếp kéo thả. */
@@ -61,7 +62,7 @@ export default function CrudPage(props: Props) {
   const onFinish = async (v: any) => {
     setSaving(true);
     try {
-      const body = toBody ? toBody(v) : v;
+      const body = toBody ? toBody(v, drawer?.record) : v;
       if (drawer?.record) await apiPut(`${endpoint}/${drawer.record._id}`, body);
       else await apiPost(endpoint, body);
       message.success('Đã lưu');
@@ -104,6 +105,7 @@ export default function CrudPage(props: Props) {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, flexWrap: 'wrap', gap: 8 }}>
         <h2 style={{ margin: 0 }}>{title}</h2>
         <Space>
+          {props.headerExtra}
           {sortLabel && <Button icon={<SortAscendingOutlined />} onClick={() => setSortOpen(true)}>Sắp xếp</Button>}
           {!noCreate && <Button type="primary" icon={<PlusOutlined />} onClick={() => openDrawer()}>{createLabel}</Button>}
         </Space>

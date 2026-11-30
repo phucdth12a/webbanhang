@@ -3,6 +3,8 @@ import ProtectedRoute from './auth/ProtectedRoute';
 import AdminLayout from './layouts/AdminLayout';
 import Brands from './pages/Brands';
 import Categories from './pages/Categories';
+import HomeBanners from './pages/HomeBanners';
+import HomeSections from './pages/HomeSections';
 import Dashboard from './pages/Dashboard';
 import Login from './pages/Login';
 import Placeholder from './pages/Placeholder';
@@ -25,8 +27,8 @@ export const router = createBrowserRouter([
           { path: 'products/:id/edit', element: <ProductForm /> },
           { path: 'categories', element: <Categories /> },
           { path: 'brands', element: <Brands /> },
-          { path: 'home/banners', element: ph('Banner / Slider') },
-          { path: 'home/sections', element: ph('Sections trang chủ') },
+          { path: 'home/banners', element: <HomeBanners /> },
+          { path: 'home/sections', element: <HomeSections /> },
           { path: 'pages', element: ph('Trang tĩnh') },
           { path: 'applications', element: ph('Ứng dụng & Giải pháp') },
           { path: 'faqs', element: ph('FAQ') },
