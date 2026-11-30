@@ -75,7 +75,7 @@ export default function ReviewSection({ slug, productName, reviews }: { slug: st
                   <Stars value={r.rating} />
                 </div>
                 <p className="text-[14.5px] text-slate-600">{r.content}</p>
-                <time className="mt-2 block text-xs text-slate-400" dateTime={r.createdAt}>
+                <time className="mt-2 block text-xs text-slate-500" dateTime={r.createdAt}>
                   {new Date(r.createdAt).toLocaleDateString('vi-VN')}
                 </time>
               </li>

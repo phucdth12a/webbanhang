@@ -19,7 +19,7 @@ function List({ categories, activeSlug, total }: Props) {
       <li>
         <Link href="/cua-hang/" className={cn(item, !activeSlug ? 'bg-primary font-bold text-white' : 'hover:bg-soft hover:text-primary')}>
           <span>Tất cả sản phẩm</span>
-          <span className={cn('text-[12px]', !activeSlug ? 'text-white/80' : 'text-slate-400')}>{total}</span>
+          <span className={cn('text-[12px]', !activeSlug ? 'text-white/80' : 'text-slate-500')}>{total}</span>
         </Link>
       </li>
       {categories.map((c) => {
@@ -28,7 +28,7 @@ function List({ categories, activeSlug, total }: Props) {
           <li key={c._id}>
             <Link href={`/danh-muc-san-pham/${c.slug}/`} aria-current={active ? 'page' : undefined} className={cn(item, active ? 'bg-primary font-bold text-white' : 'hover:bg-soft hover:text-primary')}>
               <span>{c.name}</span>
-              <span className={cn('ml-2 shrink-0 text-[12px]', active ? 'text-white/80' : 'text-slate-400')}>{c.productCount ?? 0}</span>
+              <span className={cn('ml-2 shrink-0 text-[12px]', active ? 'text-white/80' : 'text-slate-500')}>{c.productCount ?? 0}</span>
             </Link>
           </li>
         );

@@ -15,7 +15,7 @@ const schema = z.object({
   SMTP_USER: z.string().optional(),
   SMTP_PASS: z.string().optional(),
   LEAD_NOTIFY_EMAIL: z.string().optional(),
-  WEB_REVALIDATE_URL: z.string().default('http://localhost:3000/api/revalidate'),
+  WEB_REVALIDATE_URL: z.string().default('http://localhost:3000/api/revalidate/'),
   WEB_REVALIDATE_SECRET: z.string().optional(),
   ADMIN_EMAIL: z.string().optional(),
   ADMIN_PASSWORD: z.string().optional(),

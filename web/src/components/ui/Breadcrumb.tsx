@@ -23,7 +23,7 @@ export function breadcrumbJsonLd(items: Crumb[]) {
 export default function Breadcrumb({ items, className = '', light }: { items: Crumb[]; className?: string; light?: boolean }) {
   return (
     <>
-      <nav aria-label="Breadcrumb" className={`text-[13px] ${light ? 'text-white/80' : 'text-slate-500'} ${className}`}>
+      <nav aria-label="Breadcrumb" className={`text-[13px] ${light ? 'text-white/80' : 'text-slate-600'} ${className}`}>
         <ol className="flex flex-wrap items-center gap-1">
           {items.map((c, i) => {
             const last = i === items.length - 1;

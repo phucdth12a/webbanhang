@@ -30,7 +30,7 @@ export default function ProductCard({ product, priority = false }: { product: Pr
         )}
       </Link>
       <div className="flex flex-1 flex-col p-3.5 text-center">
-        {product.primaryCategory && <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-slate-400">{product.primaryCategory.name}</p>}
+        {product.primaryCategory && <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-slate-500">{product.primaryCategory.name}</p>}
         <h3 className="mb-2 line-clamp-3 text-[13.5px] font-bold uppercase leading-snug text-dark">
           <Link href={href} className="hover:text-primary">
             {product.name}

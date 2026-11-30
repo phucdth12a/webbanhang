@@ -70,6 +70,7 @@ export default async function ProductListing({ title, basePath, categorySlug, de
               <SortSelect value={sort} />
             </div>
 
+            <h2 className="sr-only">Danh sách sản phẩm</h2>
             {products.length ? (
               <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">
                 {products.map((p, i) => (

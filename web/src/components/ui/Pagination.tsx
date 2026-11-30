@@ -32,7 +32,7 @@ export default function Pagination({ page, totalPages, hrefFor }: Props) {
       )}
       {range(page, totalPages).map((n, i) =>
         n === '…' ? (
-          <span key={`e${i}`} className="px-1 text-slate-400">…</span>
+          <span key={`e${i}`} className="px-1 text-slate-500">…</span>
         ) : (
           <Link key={n} href={hrefFor(n)} aria-current={n === page ? 'page' : undefined} className={cn(item, n === page ? 'border-primary bg-primary text-white' : 'hover:bg-soft')}>
             {n}
