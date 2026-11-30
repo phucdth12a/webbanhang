@@ -91,3 +91,104 @@ POST {{api}}/auth/logout
 ### Users (admin)
 GET {{api}}/admin/users
 Authorization: Bearer {{token}}
+
+### ---------- ADMIN (cần token từ login ở trên) ----------
+### Dashboard
+GET {{api}}/admin/dashboard
+Authorization: Bearer {{token}}
+
+### Products: list / tạo / sửa / nhân bản / bulk
+GET {{api}}/admin/products?q=thanh&status=published&category=thanh-khu-tinh-dien&page=1&limit=20
+Authorization: Bearer {{token}}
+###
+POST {{api}}/admin/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "name": "Quạt ion mới", "categories": [], "images": [{ "url": "/uploads/a.jpg" }], "status": "draft" }
+###
+PUT {{api}}/admin/products/PRODUCT_ID
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "isFeatured": true }
+###
+POST {{api}}/admin/products/PRODUCT_ID/duplicate
+Authorization: Bearer {{token}}
+###
+PATCH {{api}}/admin/products/PRODUCT_ID/status
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "status": "published" }
+###
+POST {{api}}/admin/products/bulk-featured
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "ids": ["PRODUCT_ID"], "value": true }
+###
+POST {{api}}/admin/products/bulk-delete
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "ids": ["PRODUCT_ID"] }
+
+### Các resource CRUD cùng dạng: categories, brands, banners, applications, faqs, redirects, pages
+# GET/POST /admin/<resource>, GET/PUT/DELETE /admin/<resource>/:id,
+# PATCH /admin/<resource>/:id/status, PATCH /admin/<resource>/reorder  { "items": [{ "id": "...", "order": 1 }] }
+GET {{api}}/admin/categories
+Authorization: Bearer {{token}}
+###
+PATCH {{api}}/admin/banners/reorder
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "items": [{ "id": "BANNER_ID", "order": 1 }] }
+
+### Home sections (chỉ list/get/put/status/reorder)
+GET {{api}}/admin/home-sections
+Authorization: Bearer {{token}}
+
+### Menu
+GET {{api}}/admin/menus/header
+Authorization: Bearer {{token}}
+###
+PUT {{api}}/admin/menus/header
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "items": [{ "label": "Sản phẩm", "url": "/cua-hang/", "children": [] }, { "label": "BÁO GIÁ NGAY", "url": "/bao-gia/", "isButton": true }] }
+
+### Settings
+GET {{api}}/admin/settings
+Authorization: Bearer {{token}}
+###
+PUT {{api}}/admin/settings
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "siteName": "Phú Nguyễn", "hotline": "0902 602 202" }
+
+### Leads: list / chi tiết / cập nhật / export CSV
+GET {{api}}/admin/leads?type=quote&status=new&from=2026-01-01&q=0902
+Authorization: Bearer {{token}}
+###
+PUT {{api}}/admin/leads/LEAD_ID
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "status": "contacted", "note": "Đã gọi" }
+###
+GET {{api}}/admin/leads/export?type=quote
+Authorization: Bearer {{token}}
+
+### Reviews
+GET {{api}}/admin/reviews?status=pending
+Authorization: Bearer {{token}}
+###
+PATCH {{api}}/admin/reviews/REVIEW_ID/status
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "status": "approved" }

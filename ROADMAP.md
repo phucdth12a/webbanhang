@@ -483,7 +483,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 3.1 Nền tảng
 - [x] 3.2 Auth & User
 - [x] 3.3 Public API
-- [ ] 3.4 Admin API
+- [x] 3.4 Admin API
 - [ ] 3.5 Upload / Media
 
 **Phase 4 – Dữ liệu**
