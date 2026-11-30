@@ -494,7 +494,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 5.1 Layout chung
 - [x] 5.2 Component dùng chung
 - [x] 5.3 Trang chủ
-- [ ] 5.4 Cửa hàng & Danh mục
+- [x] 5.4 Cửa hàng & Danh mục
 - [ ] 5.5 Chi tiết sản phẩm
 - [ ] 5.6 Trang tĩnh
 - [ ] 5.7 LeadForm
