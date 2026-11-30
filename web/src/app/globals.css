@@ -46,3 +46,6 @@ html {
   .float-pulse::before, .float-shake > svg { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+.hero-swiper .swiper-pagination-bullet { background: #fff; opacity: 0.6; width: 22px; height: 4px; border-radius: 2px; }
+.hero-swiper .swiper-pagination-bullet-active { opacity: 1; background: #38bdf8; }
