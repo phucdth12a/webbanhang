@@ -4,16 +4,17 @@ import { useEffect, useState } from 'react';
 import { toSlug } from '../lib/slug';
 
 interface Props {
+  id?: string;
   value?: string;
   onChange?: (v: string) => void;
-  /** Giá trị nguồn (vd tên) để tự sinh slug khi chưa chỉnh tay */
+  /** Giá trị nguồn (vd tên) để tự sinh slug khi chưa chỉnh tay. Bỏ trống (undefined) khi sửa bản ghi cũ để KHÔNG đổi URL. */
   from?: string;
   disabled?: boolean;
   prefix?: string;
 }
 
 /** Ô slug: tự sinh từ `from` cho đến khi người dùng sửa tay; khi sửa bản ghi cũ thì khoá sẵn. */
-export default function SlugInput({ value, onChange, from, disabled, prefix }: Props) {
+export default function SlugInput({ id, value, onChange, from, disabled, prefix }: Props) {
   const [auto, setAuto] = useState(!value);
   const [existing] = useState(!!value); // bản ghi cũ: không tự sinh lại
 
@@ -24,6 +25,7 @@ export default function SlugInput({ value, onChange, from, disabled, prefix }: P
 
   return (
     <Input
+      id={id}
       value={value}
       disabled={disabled}
       addonBefore={prefix}

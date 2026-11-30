@@ -4,6 +4,8 @@ import AdminLayout from './layouts/AdminLayout';
 import Dashboard from './pages/Dashboard';
 import Login from './pages/Login';
 import Placeholder from './pages/Placeholder';
+import ProductForm from './pages/products/ProductForm';
+import ProductList from './pages/products/ProductList';
 
 const ph = (title: string) => <Placeholder title={title} />;
 
@@ -16,9 +18,9 @@ export const router = createBrowserRouter([
         element: <AdminLayout />,
         children: [
           { index: true, element: <Dashboard /> },
-          { path: 'products', element: ph('Sản phẩm') },
-          { path: 'products/new', element: ph('Thêm sản phẩm') },
-          { path: 'products/:id/edit', element: ph('Sửa sản phẩm') },
+          { path: 'products', element: <ProductList /> },
+          { path: 'products/new', element: <ProductForm /> },
+          { path: 'products/:id/edit', element: <ProductForm /> },
           { path: 'categories', element: ph('Danh mục') },
           { path: 'brands', element: ph('Thương hiệu') },
           { path: 'home/banners', element: ph('Banner / Slider') },
