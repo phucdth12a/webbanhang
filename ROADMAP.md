@@ -484,7 +484,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 3.2 Auth & User
 - [x] 3.3 Public API
 - [x] 3.4 Admin API
-- [ ] 3.5 Upload / Media
+- [x] 3.5 Upload / Media
 
 **Phase 4 – Dữ liệu**
 - [ ] 4.1 Crawl

@@ -192,3 +192,36 @@ Authorization: Bearer {{token}}
 Content-Type: application/json
 
 { "status": "approved" }
+
+### ---------- MEDIA ----------
+### Upload (nhiều file, field "files"; "folder" tuỳ chọn)
+POST {{api}}/admin/media
+Authorization: Bearer {{token}}
+Content-Type: multipart/form-data; boundary=----form
+
+------form
+Content-Disposition: form-data; name="folder"
+
+san-pham
+------form
+Content-Disposition: form-data; name="files"; filename="anh.jpg"
+Content-Type: image/jpeg
+
+< ./sample.jpg
+------form--
+
+###
+GET {{api}}/admin/media?folder=san-pham&page=1&limit=30
+Authorization: Bearer {{token}}
+###
+GET {{api}}/admin/media/folders
+Authorization: Bearer {{token}}
+###
+PUT {{api}}/admin/media/MEDIA_ID
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "alt": "Mô tả ảnh" }
+###
+DELETE {{api}}/admin/media/MEDIA_ID
+Authorization: Bearer {{token}}

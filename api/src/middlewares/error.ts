@@ -1,5 +1,6 @@
 import type { ErrorRequestHandler, RequestHandler } from 'express';
 import mongoose from 'mongoose';
+import multer from 'multer';
 import { ApiError } from '../utils/ApiError.js';
 import { logger } from '../utils/logger.js';
 
@@ -29,6 +30,10 @@ export const errorHandler: ErrorRequestHandler = (err, _req, res, _next) => {
     status = 409;
     code = 'DUPLICATE';
     message = `Giá trị đã tồn tại: ${Object.keys(err.keyValue ?? {}).join(', ')}`;
+  } else if (err instanceof multer.MulterError) {
+    status = err.code === 'LIMIT_FILE_SIZE' ? 413 : 400;
+    code = err.code === 'LIMIT_FILE_SIZE' ? 'FILE_TOO_LARGE' : 'UPLOAD_ERROR';
+    message = err.code === 'LIMIT_FILE_SIZE' ? 'File vượt quá 5MB' : `Lỗi upload: ${err.message}`;
   } else if (err?.type === 'entity.parse.failed') {
     status = 400;
     code = 'BAD_REQUEST';

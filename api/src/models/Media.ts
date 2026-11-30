@@ -4,6 +4,9 @@ const mediaSchema = new Schema(
   {
     filename: { type: String, required: true },
     url: { type: String, required: true },
+    key: String, // khoá lưu trữ (StorageDriver)
+    webpUrl: String,
+    webpKey: String,
     mimeType: String,
     size: Number,
     width: Number,
