@@ -24,7 +24,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const image = s?.defaultSeo?.ogImage || s?.logo;
   return {
     metadataBase: new URL(SITE_URL),
-    title,
+    title: { default: title, template: s?.siteName ? `%s - ${s.siteName}` : '%s' },
     description,
     openGraph: { type: 'website', locale: 'vi_VN', siteName: s?.siteName, title, description, images: image ? [{ url: image }] : undefined },
     twitter: { card: 'summary_large_image', title, description, images: image ? [image] : undefined },

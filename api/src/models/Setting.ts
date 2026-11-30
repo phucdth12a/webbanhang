@@ -33,6 +33,16 @@ const settingSchema = new Schema(
       phone: { type: Boolean, default: true },
       messenger: { type: Boolean, default: false },
     },
+    texts: {
+      productCtaTitle: String,
+      productCtaDescription: String,
+      productCtaBullets: [String],
+      contactFormTitle: String,
+      contactFormIntro: String,
+      quoteFormTitle: String,
+      quoteFormIntro: String,
+      leadSuccessMessage: String,
+    },
     interestOptions: [String], // "Thiết bị / giải pháp quan tâm" của LeadForm
     defaultSeo: seoSchema,
     scripts: {

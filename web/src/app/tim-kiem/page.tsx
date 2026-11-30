@@ -6,7 +6,7 @@ import ProductCard from '@/components/ui/ProductCard';
 import SearchBox from '@/components/layout/SearchBox';
 import { getProducts } from '@/lib/api';
 
-export const metadata: Metadata = { title: 'Tìm kiếm - Khử Tĩnh Điện Phú Nguyễn', robots: { index: false, follow: true } };
+export const metadata: Metadata = { title: 'Tìm kiếm', robots: { index: false, follow: true } };
 
 type Props = { searchParams: { s?: string; page?: string } };
 

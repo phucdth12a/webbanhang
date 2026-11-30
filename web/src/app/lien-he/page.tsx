@@ -26,9 +26,9 @@ export default async function ContactPage() {
             )}
           </div>
           <div className="rounded-2xl border border-border bg-white p-6 shadow-sm md:p-8">
-            <h2 className="mb-1 text-[22px] font-extrabold text-[#0e2a47]">Gửi Yêu Cầu Tư Vấn &amp; Khảo Sát</h2>
-            <p className="mb-6 text-[14px] text-slate-600">Quý khách vui lòng để lại thông tin nhu cầu thiết bị hoặc mô tả vấn đề tĩnh điện, chúng tôi sẽ phản hồi trong vòng 15 phút.</p>
-            <LeadForm type="contact" interestOptions={s.interestOptions} />
+            <h2 className="mb-1 text-[22px] font-extrabold text-[#0e2a47]">{s.texts?.contactFormTitle || 'Gửi Yêu Cầu Tư Vấn & Khảo Sát'}</h2>
+            <p className="mb-6 text-[14px] text-slate-600">{s.texts?.contactFormIntro || 'Quý khách vui lòng để lại thông tin nhu cầu thiết bị hoặc mô tả vấn đề tĩnh điện, chúng tôi sẽ phản hồi trong vòng 15 phút.'}</p>
+            <LeadForm type="contact" interestOptions={s.interestOptions} successMessage={s.texts?.leadSuccessMessage} />
           </div>
         </div>
       </Container>

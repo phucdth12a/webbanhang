@@ -17,7 +17,7 @@ const schema = z.object({
     .string()
     .trim()
     .min(1, 'Vui lòng nhập số điện thoại')
-    .refine((v) => VN_PHONE.test(v.replace(/[\s.-]/g, '')), 'Số điện thoại không hợp lệ (VD: 0902602202)'),
+    .refine((v) => VN_PHONE.test(v.replace(/[\s.-]/g, '')), 'Số điện thoại không hợp lệ'),
   email: z.string().trim().refine((v) => !v || z.string().email().safeParse(v).success, 'Email không hợp lệ'),
   company: z.string().trim().max(200),
   interest: z.string(),
@@ -32,13 +32,14 @@ interface Props {
   productRef?: string;
   productName?: string;
   submitLabel?: string;
+  successMessage?: string;
   onSuccess?: () => void;
   className?: string;
 }
 
 const field = 'w-full rounded-lg border border-border bg-white px-4 py-2.5 text-[14.5px] outline-none transition-colors placeholder:text-slate-400 focus:border-primary focus:ring-2 focus:ring-primary/15';
 
-export default function LeadForm({ type, interestOptions = [], productRef, productName, submitLabel, onSuccess, className }: Props) {
+export default function LeadForm({ type, interestOptions = [], productRef, productName, submitLabel, successMessage, onSuccess, className }: Props) {
   const [done, setDone] = useState(false);
   const [serverError, setServerError] = useState('');
   const {
@@ -99,7 +100,7 @@ export default function LeadForm({ type, interestOptions = [], productRef, produ
       <div role="status" className={cn('rounded-xl border border-green-200 bg-green-50 p-8 text-center', className)}>
         <CheckCircle2 size={44} className="mx-auto mb-3 text-green-600" />
         <p className="text-lg font-bold text-green-800">Cảm ơn bạn!</p>
-        <p className="mt-1 text-green-700">Chúng tôi sẽ phản hồi trong vòng 15 phút.</p>
+        <p className="mt-1 text-green-700">{successMessage || 'Chúng tôi sẽ phản hồi trong vòng 15 phút.'}</p>
         <button type="button" onClick={() => setDone(false)} className="mt-5 text-sm font-semibold text-primary underline">
           Gửi yêu cầu khác
         </button>

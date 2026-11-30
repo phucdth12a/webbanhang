@@ -6,7 +6,7 @@ export const revalidate = 300;
 export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
   const { page } = parseListParams(searchParams);
   return {
-    title: `Cửa hàng${page > 1 ? ` - Trang ${page}` : ''} - Khử Tĩnh Điện Phú Nguyễn`,
+    title: `Cửa hàng${page > 1 ? ` - Trang ${page}` : ''}`,
     description: 'Danh mục thiết bị khử tĩnh điện công nghiệp chính hãng: thanh khử tĩnh điện, quạt ion, dao hơi, máy đo tĩnh điện, hệ thống nạp điện.',
     alternates: { canonical: page > 1 ? `/cua-hang/?page=${page}` : '/cua-hang/' },
   };

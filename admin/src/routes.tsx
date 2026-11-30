@@ -14,6 +14,7 @@ import Reviews from './pages/Reviews';
 import Users from './pages/Users';
 import MediaPage from './pages/MediaPage';
 import MenusPage from './pages/MenusPage';
+import SettingsPage from './pages/SettingsPage';
 import Login from './pages/Login';
 import StaticPages from './pages/StaticPages';
 import Placeholder from './pages/Placeholder';
@@ -45,7 +46,7 @@ export const router = createBrowserRouter([
           { path: 'reviews', element: <Reviews /> },
           { path: 'media', element: <MediaPage /> },
           { path: 'menus', element: <MenusPage /> },
-          { path: 'settings', element: ph('Cài đặt') },
+          { path: 'settings', element: <SettingsPage /> },
           { path: 'redirects', element: <Redirects /> },
           {
             element: <ProtectedRoute role="admin" />,

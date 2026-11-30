@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const image = p.seo?.ogImage || p.images?.[0]?.url;
   const description = p.seo?.metaDescription || stripHtml(p.shortDescription);
   return {
-    title: p.seo?.metaTitle || `${p.name} - Khử Tĩnh Điện Phú Nguyễn`,
+    title: p.seo?.metaTitle ? { absolute: p.seo.metaTitle } : p.name,
     description,
     alternates: { canonical: p.seo?.canonical || url },
     robots: p.seo?.noindex ? { index: false } : undefined,
@@ -54,6 +54,10 @@ export default async function ProductPage({ params }: Props) {
 
   const hasTableInDescription = /<table/i.test(p.description ?? '');
   const zalo = zaloLink(s.zalo || s.hotline);
+  const t = s.texts ?? {};
+  const ctaTitle = t.productCtaTitle || 'Tư Vấn Kỹ Thuật & Báo Giá Chính Hãng';
+  const ctaDesc = t.productCtaDescription || `${s.companyName ?? ''} chuyên phân phối thiết bị khử tĩnh điện — hỗ trợ khảo sát & tư vấn giải pháp 24/7.`;
+  const ctaBullets = t.productCtaBullets?.length ? t.productCtaBullets : ['100% Sản phẩm chính hãng', 'Giao hàng toàn quốc', 'Bảo hành chính hãng chu đáo'];
 
   const descriptionTab = (
     <div>
@@ -84,7 +88,7 @@ export default async function ProductPage({ params }: Props) {
         </>
       )}
       <div className="mt-10 rounded-xl border-l-4 border-primary bg-[#f0f7ff] p-6">
-        <h3 className="mb-2 text-[17px] font-extrabold uppercase text-[#0e2a47]">Tư vấn kỹ thuật & báo giá chính hãng</h3>
+        <h3 className="mb-2 text-[17px] font-extrabold uppercase text-[#0e2a47]">{ctaTitle}</h3>
         <ul className="space-y-1 text-[14.5px] text-slate-700">
           {s.hotline && (
             <li>
@@ -135,10 +139,8 @@ export default async function ProductPage({ params }: Props) {
             {p.shortDescription && <RichContent html={p.shortDescription} className="mb-6 prose-p:text-[15px] prose-p:text-slate-600" />}
 
             <div className="rounded-xl border border-[#cce3ff] bg-[#f0f7ff] p-5">
-              <h2 className="mb-1 flex items-center gap-2 text-[15px] font-extrabold text-[#0e2a47]">⚡ Tư Vấn Kỹ Thuật &amp; Báo Giá Chính Hãng</h2>
-              <p className="mb-4 text-[13px] leading-relaxed text-slate-600">
-                {s.companyName} chuyên phân phối thiết bị khử tĩnh điện — hỗ trợ khảo sát &amp; tư vấn giải pháp 24/7.
-              </p>
+              <h2 className="mb-1 flex items-center gap-2 text-[15px] font-extrabold text-[#0e2a47]">⚡ {ctaTitle}</h2>
+              <p className="mb-4 text-[13px] leading-relaxed text-slate-600">{ctaDesc}</p>
               <div className="mb-4 grid gap-2 sm:grid-cols-2">
                 {zalo && (
                   <a href={zalo} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-bold text-white transition-colors bg-[#0068ff] hover:bg-[#0052cc]">
@@ -151,9 +153,13 @@ export default async function ProductPage({ params }: Props) {
                   </a>
                 )}
               </div>
-              <QuoteModal productRef={p._id} productName={p.name} interestOptions={s.interestOptions} />
+              <QuoteModal productRef={p._id} productName={p.name} interestOptions={s.interestOptions} successMessage={t.leadSuccessMessage} />
               <p className="mt-4 border-t border-dashed border-[#cce3ff] pt-3 text-[12.5px] leading-relaxed text-slate-600">
-                ✓ 100% Sản phẩm chính hãng &nbsp;·&nbsp; ✓ Giao hàng toàn quốc &nbsp;·&nbsp; ✓ Bảo hành chính hãng chu đáo
+                {ctaBullets.map((b, i) => (
+                  <span key={b}>
+                    {i > 0 && <>&nbsp;·&nbsp; </>}✓ {b.replace(/^✓\s*/, '')}
+                  </span>
+                ))}
               </p>
             </div>
           </div>

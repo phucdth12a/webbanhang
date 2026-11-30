@@ -21,9 +21,9 @@ export default async function QuotePage() {
         <div className="grid gap-10 lg:grid-cols-[5fr_7fr]">
           <RichContent html={page.content} plain />
           <div className="rounded-2xl border border-border bg-white p-6 shadow-sm md:p-8">
-            <h2 className="mb-1 text-[22px] font-extrabold text-[#0e2a47]">Gửi Yêu Cầu Báo Giá</h2>
-            <p className="mb-6 text-[14px] text-slate-600">Quý khách vui lòng điền thông tin bên dưới, chuyên viên sẽ phản hồi trong vòng 15 phút.</p>
-            <LeadForm type="quote" interestOptions={s.interestOptions} />
+            <h2 className="mb-1 text-[22px] font-extrabold text-[#0e2a47]">{s.texts?.quoteFormTitle || 'Gửi Yêu Cầu Báo Giá'}</h2>
+            <p className="mb-6 text-[14px] text-slate-600">{s.texts?.quoteFormIntro || 'Quý khách vui lòng điền thông tin bên dưới, chuyên viên sẽ phản hồi trong vòng 15 phút.'}</p>
+            <LeadForm type="quote" interestOptions={s.interestOptions} successMessage={s.texts?.leadSuccessMessage} />
           </div>
         </div>
       </Container>

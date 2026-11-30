@@ -510,7 +510,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 6.6 Trang tĩnh, Ứng dụng, FAQ
 - [x] 6.7 Leads
 - [x] 6.8 Đánh giá, Thư viện ảnh, Menu, Redirect, Users
-- [ ] 6.9 Cài đặt
+- [x] 6.9 Cài đặt
 
 **Phase 7 – Hoàn thiện**
 - [ ] 7.1 Kiểm thử
@@ -535,3 +535,4 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - Crawl thực tế (Phase 4): site gốc hiện có **76 sản phẩm** (không phải 62), **10 danh mục phẳng** (không có cấp cha/con; `thiet-bi-eltech` không hiện ở lưới trang chủ), trang chủ lưới danh mục có 9 thẻ. Home `applications` dùng 6 thẻ riêng (`data.items`) khác 6 khối ở `/ung-dung-giai-phap/` (là collection Application). Hero slide 1 gốc ghi Fraser, khối brand ghi Eltech – giữ nguyên theo trang.
 - Model bổ sung khi seed: `Category.homeSummary`, `Application.badge`, `Page.subtitle`. `/api/home` ưu tiên `data.featuredSlugs` / `data.productSlugs` của section (giữ đúng thứ tự gốc), rồi mới tới `isFeatured` / theo brand.
 - Phase 5: Lighthouse mobile (chạy local, production build, `sharp` đã cài – thiếu `sharp` thì Performance trang chủ chỉ ~50): Home 88 / Cửa hàng 88 / Sản phẩm 86 / Liên hệ 100 (Performance); SEO 100 mọi trang; Accessibility 95–100. Trang CMS (`gioi-thieu`, `ung-dung-giai-phap`, `lien-he`, `bao-gia`) dùng CSS `.cms` trong globals.css để dựng lại lưới 12 cột Flatsome của HTML gốc.
+- Phase 6: Admin dùng antd 6 / React 19 / Tiptap 3 (ngoài ROADMAP: thêm `recharts`, `@dnd-kit`). Dùng chung `CrudPage` + `DataTable` + `SortModal`. Menu header lồng cấp sửa bằng cây kéo thả. Thêm `Setting.texts` (hộp tư vấn sản phẩm, tiêu đề/mô tả form liên hệ & báo giá, lời cảm ơn) và `LOGIN_RATE_LIMIT` (env) cho API. Web thêm route `[slug]` hiển thị trang CMS do admin tạo, và `title.template` lấy từ `Setting.siteName` (không còn hard-code tên công ty ở metadata).

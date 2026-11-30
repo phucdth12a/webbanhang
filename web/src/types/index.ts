@@ -36,6 +36,16 @@ export interface Settings {
   socials?: { facebook?: string; instagram?: string; youtube?: string };
   footer?: { description?: string; commitments?: string[]; copyright?: string };
   floatingButtons?: { zalo?: boolean; phone?: boolean; messenger?: boolean };
+  texts?: {
+    productCtaTitle?: string;
+    productCtaDescription?: string;
+    productCtaBullets?: string[];
+    contactFormTitle?: string;
+    contactFormIntro?: string;
+    quoteFormTitle?: string;
+    quoteFormIntro?: string;
+    leadSuccessMessage?: string;
+  };
   interestOptions?: string[];
   defaultSeo?: Seo;
   scripts?: { head?: string; body?: string };

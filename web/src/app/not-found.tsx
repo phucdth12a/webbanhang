@@ -3,7 +3,7 @@ import { buttonClass } from '@/components/ui/Button';
 import Container from '@/components/ui/Container';
 import SearchBox from '@/components/layout/SearchBox';
 
-export const metadata = { title: 'Không tìm thấy trang - Khử Tĩnh Điện Phú Nguyễn', robots: { index: false } };
+export const metadata = { title: 'Không tìm thấy trang', robots: { index: false } };
 
 export default function NotFound() {
   return (

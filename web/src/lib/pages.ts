@@ -6,7 +6,7 @@ export async function pageMetadata(slug: string, fallbackTitle: string): Promise
   const p = (await getPage(slug))?.data;
   const url = `/${slug}/`;
   return {
-    title: p?.seo?.metaTitle || `${p?.title || fallbackTitle} - Khử Tĩnh Điện Phú Nguyễn`,
+    title: p?.seo?.metaTitle ? { absolute: p.seo.metaTitle } : p?.title || fallbackTitle,
     description: p?.seo?.metaDescription || stripHtml(p?.subtitle || p?.content),
     alternates: { canonical: p?.seo?.canonical || url },
     robots: p?.seo?.noindex ? { index: false } : undefined,

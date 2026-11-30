@@ -165,6 +165,10 @@ export const settingUpdate = z
     socials: z.object({ facebook: text.optional(), instagram: text.optional(), youtube: text.optional() }),
     footer: z.object({ description: text.optional(), commitments: z.array(text).optional(), copyright: text.optional() }),
     floatingButtons: z.object({ zalo: z.boolean().optional(), phone: z.boolean().optional(), messenger: z.boolean().optional() }),
+    texts: z.object({
+      productCtaTitle: text.optional(), productCtaDescription: text.optional(), productCtaBullets: z.array(text).optional(),
+      contactFormTitle: text.optional(), contactFormIntro: text.optional(), quoteFormTitle: text.optional(), quoteFormIntro: text.optional(), leadSuccessMessage: text.optional(),
+    }),
     interestOptions: z.array(text),
     defaultSeo: seo,
     scripts: z.object({ head: text.optional(), body: text.optional() }),

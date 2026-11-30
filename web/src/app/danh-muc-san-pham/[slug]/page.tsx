@@ -19,7 +19,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const { page } = parseListParams(searchParams);
   const base = `/danh-muc-san-pham/${cat.slug}/`;
   return {
-    title: cat.seo?.metaTitle || `${cat.name}${page > 1 ? ` - Trang ${page}` : ''} - Khử Tĩnh Điện Phú Nguyễn`,
+    title: cat.seo?.metaTitle ? { absolute: cat.seo.metaTitle } : `${cat.name}${page > 1 ? ` - Trang ${page}` : ''}`,
     description: cat.seo?.metaDescription || stripHtml(cat.description),
     alternates: { canonical: page > 1 ? `${base}?page=${page}` : base },
     robots: cat.seo?.noindex ? { index: false } : undefined,

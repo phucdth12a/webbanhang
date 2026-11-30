@@ -10,9 +10,10 @@ interface Props {
   productName: string;
   interestOptions?: string[];
   label?: string;
+  successMessage?: string;
 }
 
-export default function QuoteModal({ productRef, productName, interestOptions, label = 'Yêu cầu báo giá sản phẩm này' }: Props) {
+export default function QuoteModal({ productRef, productName, interestOptions, label = 'Yêu cầu báo giá sản phẩm này', successMessage }: Props) {
   const [open, setOpen] = useState(false);
   const closeRef = useRef<HTMLButtonElement>(null);
 
@@ -42,7 +43,7 @@ export default function QuoteModal({ productRef, productName, interestOptions, l
             </button>
             <h2 className="mb-1 pr-8 text-xl font-extrabold text-[#0e2a47]">Yêu cầu báo giá</h2>
             <p className="mb-5 text-sm text-slate-600">{productName}</p>
-            <LeadForm type="quote" productRef={productRef} productName={productName} interestOptions={interestOptions} />
+            <LeadForm type="quote" productRef={productRef} productName={productName} interestOptions={interestOptions} successMessage={successMessage} />
           </div>
         </div>
       )}
