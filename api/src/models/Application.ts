@@ -6,6 +6,7 @@ const applicationSchema = new Schema(
     slug: { type: String, required: true, unique: true, index: true }, // dùng làm anchor (#ep-nhua)
     icon: String,
     image: String,
+    badge: String, // vd "Giải Pháp 01 · Ngành Bao Bì & Cuộn Màng"
     summary: String,
     content: String, // HTML
     relatedProducts: [{ type: Schema.Types.ObjectId, ref: 'Product' }],

@@ -487,8 +487,8 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 3.5 Upload / Media
 
 **Phase 4 – Dữ liệu**
-- [ ] 4.1 Crawl
-- [ ] 4.2 Seed
+- [x] 4.1 Crawl
+- [x] 4.2 Seed
 
 **Phase 5 – Web**
 - [ ] 5.1 Layout chung
@@ -532,3 +532,5 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 
 - Nội dung site gốc chưa thống nhất: trang chủ ghi thương hiệu Fraser (UK), nhưng một số trang sản phẩm ghi Eltech Engineers. Seed theo đúng từng trang, admin sẽ chỉnh sau.
 - Link mạng xã hội (Facebook/Instagram/YouTube) trên site gốc đang là `#` → để trống trong Setting.
+- Crawl thực tế (Phase 4): site gốc hiện có **76 sản phẩm** (không phải 62), **10 danh mục phẳng** (không có cấp cha/con; `thiet-bi-eltech` không hiện ở lưới trang chủ), trang chủ lưới danh mục có 9 thẻ. Home `applications` dùng 6 thẻ riêng (`data.items`) khác 6 khối ở `/ung-dung-giai-phap/` (là collection Application). Hero slide 1 gốc ghi Fraser, khối brand ghi Eltech – giữ nguyên theo trang.
+- Model bổ sung khi seed: `Category.homeSummary`, `Application.badge`, `Page.subtitle`. `/api/home` ưu tiên `data.featuredSlugs` / `data.productSlugs` của section (giữ đúng thứ tự gốc), rồi mới tới `isFeatured` / theo brand.

@@ -14,3 +14,4 @@ coverage/
 .idea/
 .cache/
 database/seed-data/images/
+backups/

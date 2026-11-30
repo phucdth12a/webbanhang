@@ -28,6 +28,18 @@ import { productsQuerySchema, reviewSchema } from './public.schema.js';
 
 export const publicRouter = Router();
 
+/** Nếu admin cấu hình sẵn danh sách slug → giữ đúng thứ tự đó; không thì lọc theo điều kiện. */
+async function pickProducts(slugs: unknown, fallback: Record<string, unknown>, limit: number) {
+  const find = (filter: Record<string, unknown>) =>
+    Product.find({ status: 'published', ...filter }).select(LIST_SELECT).populate(LIST_POPULATE);
+  if (Array.isArray(slugs) && slugs.length) {
+    const list = await find({ slug: { $in: slugs } }).lean();
+    const order = new Map(slugs.map((s, i) => [String(s), i]));
+    return list.sort((a, b) => (order.get(a.slug) ?? 0) - (order.get(b.slug) ?? 0)).slice(0, limit);
+  }
+  return find(fallback).sort({ order: 1, createdAt: -1 }).limit(limit).lean();
+}
+
 // ---------- Settings (+ menus) ----------
 publicRouter.get(
   '/settings',
@@ -64,12 +76,7 @@ publicRouter.get(
           break;
         case 'featured_products':
           extra = {
-            products: await Product.find({ status: 'published', isFeatured: true })
-              .sort({ order: 1, createdAt: -1 })
-              .limit(limit ?? 8)
-              .select(LIST_SELECT)
-              .populate(LIST_POPULATE)
-              .lean(),
+            products: await pickProducts(data.featuredSlugs, { isFeatured: true }, limit ?? 8),
             totalProducts,
           };
           break;
@@ -77,14 +84,7 @@ publicRouter.get(
           const brand = await Brand.findOne(data.brandSlug ? { slug: data.brandSlug } : { showOnHome: true }).lean();
           extra = {
             brand,
-            products: brand
-              ? await Product.find({ status: 'published', brand: brand._id })
-                  .sort({ order: 1, createdAt: -1 })
-                  .limit(limit ?? 5)
-                  .select(LIST_SELECT)
-                  .populate(LIST_POPULATE)
-                  .lean()
-              : [],
+            products: brand ? await pickProducts(data.productSlugs, { brand: brand._id }, limit ?? 5) : [],
           };
           break;
         }

@@ -6,6 +6,7 @@ const categorySchema = new Schema(
     name: { type: String, required: true, trim: true },
     slug: { type: String, required: true, unique: true, index: true },
     description: String,
+    homeSummary: String, // mô tả ngắn hiển thị ở thẻ danh mục trang chủ
     image: String,
     parent: { type: Schema.Types.ObjectId, ref: 'Category', default: null },
     order: { type: Number, default: 0 },

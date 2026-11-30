@@ -44,6 +44,7 @@ export const categoryCreate = z.object({
   name: z.string().trim().min(1),
   slug,
   description: html.optional(),
+  homeSummary: text.optional(),
   image: text.optional(),
   parent: oid.nullable().optional(),
   order,
@@ -89,6 +90,7 @@ const section = z.object({
 export const pageCreate = z.object({
   title: z.string().trim().min(1),
   slug,
+  subtitle: text.optional(),
   content: html.optional(),
   sections: z.array(section).optional(),
   status: z.enum(['draft', 'published']).optional(),
@@ -108,6 +110,7 @@ export const applicationCreate = z.object({
   title: z.string().trim().min(1),
   slug,
   icon: text.optional(),
+  badge: text.optional(),
   image: text.optional(),
   summary: text.optional(),
   content: html.optional(),
