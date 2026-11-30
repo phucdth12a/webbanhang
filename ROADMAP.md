@@ -491,7 +491,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 4.2 Seed
 
 **Phase 5 – Web**
-- [ ] 5.1 Layout chung
+- [x] 5.1 Layout chung
 - [ ] 5.2 Component dùng chung
 - [ ] 5.3 Trang chủ
 - [ ] 5.4 Cửa hàng & Danh mục
