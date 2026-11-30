@@ -101,6 +101,7 @@ export default function AdminLayout() {
           <Space size="middle">
             <a href={import.meta.env.VITE_WEB_URL || 'http://localhost:3000'} target="_blank" rel="noreferrer"><LinkOutlined /> Xem website</a>
             <Dropdown
+              trigger={['click']}
               menu={{
                 items: [
                   { key: 'pw', icon: <LockOutlined />, label: 'Đổi mật khẩu', onClick: () => setPwOpen(true) },

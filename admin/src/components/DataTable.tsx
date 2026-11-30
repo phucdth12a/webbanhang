@@ -19,15 +19,19 @@ interface Props<T> {
   pagination?: boolean;
   rowKey?: string;
   refetchInterval?: number;
+  /** Biến đổi dữ liệu trước khi hiển thị (vd dựng cây) */
+  transform?: (rows: T[]) => T[];
+  expandAll?: boolean;
 }
 
 /** Bảng dữ liệu phân trang / tìm kiếm phía server. */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export default function DataTable<T extends Record<string, any>>({ endpoint, columns, params, searchPlaceholder = 'Tìm kiếm...', toolbar, selectable, onSelectionChange, pageSize = 20, pagination = true, rowKey = '_id', refetchInterval }: Props<T>) {
+export default function DataTable<T extends Record<string, any>>({ endpoint, columns, params, searchPlaceholder = 'Tìm kiếm...', toolbar, selectable, onSelectionChange, pageSize = 20, pagination = true, rowKey = '_id', refetchInterval, transform, expandAll }: Props<T>) {
   const [page, setPage] = useState(1);
   const [limit, setLimit] = useState(pageSize);
   const [q, setQ] = useState('');
   const [selected, setSelected] = useState<Key[]>([]);
+  const [expanded, setExpanded] = useState<Key[] | null>(null); // null = mở hết (khi expandAll)
   const paramsKey = JSON.stringify(params ?? {});
 
   // đổi bộ lọc / từ khoá → về trang 1 (điều chỉnh state ngay trong render, không dùng effect)
@@ -56,6 +60,8 @@ export default function DataTable<T extends Record<string, any>>({ endpoint, col
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [query.data]);
 
+  const rows = transform && query.data ? transform(query.data.data) : query.data?.data;
+
   return (
     <div>
       <Space wrap style={{ marginBottom: 16, width: '100%' }}>
@@ -66,7 +72,8 @@ export default function DataTable<T extends Record<string, any>>({ endpoint, col
       <Table<T>
         rowKey={rowKey}
         columns={columns}
-        dataSource={query.data?.data}
+        dataSource={rows}
+        expandable={expandAll ? { expandedRowKeys: expanded ?? parentKeys(rows, rowKey), onExpandedRowsChange: (k) => setExpanded([...k]) } : undefined}
         loading={query.isLoading || query.isFetching}
         scroll={{ x: 'max-content' }}
         rowSelection={selectable ? { selectedRowKeys: selected, onChange: (k) => { setSelected(k); onSelectionChange?.(k); } } : undefined}
@@ -78,4 +85,12 @@ export default function DataTable<T extends Record<string, any>>({ endpoint, col
       />
     </div>
   );
+}
+
+/* eslint-disable @typescript-eslint/no-explicit-any */
+function parentKeys(rows: any[] | undefined, rowKey: string): Key[] {
+  const out: Key[] = [];
+  const walk = (list: any[]) => list.forEach((r) => { if (r.children?.length) { out.push(r[rowKey]); walk(r.children); } });
+  walk(rows ?? []);
+  return out;
 }

@@ -8,7 +8,7 @@ import { useBrandOptions, useCategoryOptions, useProductOptions } from '../../ap
 import { ImageListPicker } from '../../components/ImagePicker';
 import RichEditor from '../../components/RichEditor';
 import SeoFields from '../../components/SeoFields';
-import SlugInput from '../../components/SlugInput';
+import SlugField from '../../components/SlugField';
 import SortableRows from '../../components/SortableRows';
 import { STATUS_OPTIONS } from '../../components/StatusTag';
 import { WEB_URL } from '../../lib/slug';
@@ -79,7 +79,6 @@ export default function ProductForm() {
   }, [dirty]);
 
   const watchedCats: string[] = Form.useWatch('categories', form) ?? [];
-  const name = Form.useWatch('name', form);
 
   const relatedOptions = [
     ...((existing.data?.related as any[]) ?? []),
@@ -145,7 +144,7 @@ export default function ProductForm() {
               <>
                 <Form.Item name="name" label="Tên sản phẩm" rules={[{ required: true, message: 'Vui lòng nhập tên sản phẩm' }]}><Input size="large" /></Form.Item>
                 <Space style={{ width: '100%' }} size={16} align="start" wrap>
-                  <Form.Item name="slug" label="Slug (URL)" style={{ width: 360 }} extra="Tự sinh từ tên, có thể chỉnh tay"><SlugInput from={isEdit ? undefined : name} prefix="/san-pham/" /></Form.Item>
+                  <div style={{ width: 360 }}><SlugField form={form} editing={isEdit} prefix="/san-pham/" /></div>
                   <Form.Item name="sku" label="SKU / Mã" style={{ width: 200 }}><Input /></Form.Item>
                 </Space>
                 <Form.Item name="categories" label="Danh mục"><Select mode="multiple" options={cats.options} loading={cats.loading} optionFilterProp="label" placeholder="Chọn một hoặc nhiều danh mục" /></Form.Item>

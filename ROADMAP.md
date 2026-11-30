@@ -505,7 +505,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 6.1 Nền tảng Admin
 - [x] 6.2 Dashboard
 - [x] 6.3 Sản phẩm
-- [ ] 6.4 Danh mục & Thương hiệu
+- [x] 6.4 Danh mục & Thương hiệu
 - [ ] 6.5 Trang chủ
 - [ ] 6.6 Trang tĩnh, Ứng dụng, FAQ
 - [ ] 6.7 Leads

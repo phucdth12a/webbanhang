@@ -6,6 +6,7 @@ const schema = z.object({
   PORT: z.coerce.number().default(4000),
   MONGO_URI: z.string().default('mongodb://localhost:27017/khutinhdien'),
   JWT_SECRET: z.string().min(8).default('dev-secret-change-me'),
+  LOGIN_RATE_LIMIT: z.coerce.number().default(10), // số lần đăng nhập / 15 phút / IP
   JWT_EXPIRES: z.string().default('7d'),
   CORS_ORIGINS: z.string().default('http://localhost:3000,http://localhost:5173'),
   UPLOAD_DIR: z.string().default('uploads'),
