@@ -137,8 +137,25 @@ function fixEmails($: cheerio.CheerioAPI, scope?: cheerio.Cheerio<any>) {
 }
 
 // ---------------------------------------------------------------- html cleaning
+
+/** Flatsome đặt style theo id trong <style> (vd "#section_123 { background-color: #0e2a47 }").
+ *  Chuyển các rule gốc (ngoài @media) thành inline style để nội dung không phụ thuộc CSS của site gốc. */
+function inlineIdStyles($: cheerio.CheerioAPI, el: cheerio.Cheerio<any>) {
+  el.find('style').each((_, st) => {
+    const css = $(st).text().replace(/@media[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}/g, ''); // bỏ khối @media
+    for (const m of css.matchAll(/#([\w-]+)\s*\{([^{}]*)\}/g)) {
+      const target = el.find(`#${m[1]}`).first().length ? el.find(`#${m[1]}`).first() : el.is(`#${m[1]}`) ? el : null;
+      if (!target) continue;
+      const decl = m[2].trim().replace(/\s+/g, ' ');
+      const prev = (target.attr('style') ?? '').replace(/;?\s*$/, '');
+      target.attr('style', (prev ? prev + '; ' : '') + decl);
+    }
+  });
+}
+
 /** Làm sạch HTML nội dung: bỏ script/style/form, đổi URL nội bộ về đường dẫn tương đối, tải ảnh. */
 async function cleanHtml($: cheerio.CheerioAPI, el: cheerio.Cheerio<any>): Promise<string> {
+  inlineIdStyles($, el);
   el.find('script, style, noscript, form, iframe, .tgcd-single-cta, .product-support-box').remove();
   fixEmails($, el);
   for (const node of el.find('img').toArray()) {

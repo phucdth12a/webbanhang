@@ -11,8 +11,9 @@ export function sanitize(html: string): string {
   });
 }
 
-export default function RichContent({ html, className }: { html?: string; className?: string }) {
+export default function RichContent({ html, className, plain }: { html?: string; className?: string; plain?: boolean }) {
   if (!html) return null;
+  if (plain) return <div className={cn('cms', className)} dangerouslySetInnerHTML={{ __html: sanitize(html) }} />;
   return (
     <div
       className={cn(

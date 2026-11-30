@@ -496,7 +496,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 5.3 Trang chủ
 - [x] 5.4 Cửa hàng & Danh mục
 - [x] 5.5 Chi tiết sản phẩm
-- [ ] 5.6 Trang tĩnh
+- [x] 5.6 Trang tĩnh
 - [x] 5.7 LeadForm
 - [ ] 5.8 Tìm kiếm & 404
 - [ ] 5.9 SEO & hiệu năng
