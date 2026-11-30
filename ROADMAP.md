@@ -509,7 +509,7 @@ cd admin && cp .env.example .env && npm i && npm run dev       # http://localhos
 - [x] 6.5 Trang chủ
 - [x] 6.6 Trang tĩnh, Ứng dụng, FAQ
 - [x] 6.7 Leads
-- [ ] 6.8 Đánh giá, Thư viện ảnh, Menu, Redirect, Users
+- [x] 6.8 Đánh giá, Thư viện ảnh, Menu, Redirect, Users
 - [ ] 6.9 Cài đặt
 
 **Phase 7 – Hoàn thiện**

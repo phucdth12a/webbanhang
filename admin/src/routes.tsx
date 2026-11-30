@@ -9,6 +9,11 @@ import HomeBanners from './pages/HomeBanners';
 import HomeSections from './pages/HomeSections';
 import Dashboard from './pages/Dashboard';
 import Leads from './pages/Leads';
+import Redirects from './pages/Redirects';
+import Reviews from './pages/Reviews';
+import Users from './pages/Users';
+import MediaPage from './pages/MediaPage';
+import MenusPage from './pages/MenusPage';
 import Login from './pages/Login';
 import StaticPages from './pages/StaticPages';
 import Placeholder from './pages/Placeholder';
@@ -37,14 +42,14 @@ export const router = createBrowserRouter([
           { path: 'applications', element: <Applications /> },
           { path: 'faqs', element: <Faqs /> },
           { path: 'leads', element: <Leads /> },
-          { path: 'reviews', element: ph('Đánh giá') },
-          { path: 'media', element: ph('Thư viện ảnh') },
-          { path: 'menus', element: ph('Menu') },
+          { path: 'reviews', element: <Reviews /> },
+          { path: 'media', element: <MediaPage /> },
+          { path: 'menus', element: <MenusPage /> },
           { path: 'settings', element: ph('Cài đặt') },
-          { path: 'redirects', element: ph('Redirect') },
+          { path: 'redirects', element: <Redirects /> },
           {
             element: <ProtectedRoute role="admin" />,
-            children: [{ path: 'users', element: ph('Người dùng') }],
+            children: [{ path: 'users', element: <Users /> }],
           },
           { path: '*', element: ph('Không tìm thấy trang') },
         ],
