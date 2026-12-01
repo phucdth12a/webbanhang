@@ -11,7 +11,7 @@ beforeAll(async () => {
   const root = await Category.create({ name: 'Thanh khử tĩnh điện', slug: 'thanh-khu-tinh-dien', showOnHome: true });
   const child = await Category.create({ name: 'Thanh tầm xa', slug: 'thanh-tam-xa', parent: root._id });
   const other = await Category.create({ name: 'Quạt ion', slug: 'quat-ion' });
-  const brand = await Brand.create({ name: 'Eltech Engineers', slug: 'eltech-engineers', showOnHome: true });
+  const brand = await Brand.create({ name: 'Datchi', slug: 'datchi', showOnHome: true });
   const mk = (name: string, slug: string, cats: Types.ObjectId[], extra = {}) =>
     Product.create({ name, slug, categories: cats, primaryCategory: cats[0], images: [{ url: `/uploads/${slug}.jpg` }], ...extra });
   await mk('Thanh Tầm Xa A1', 'thanh-tam-xa-a1', [child._id], { isFeatured: true, brand: brand._id, viewCount: 5 });
@@ -64,7 +64,7 @@ describe('public API', () => {
     expect(all.body.meta.total).toBe(3);
     const cat = await request(app).get('/api/products?category=thanh-khu-tinh-dien');
     expect(cat.body.meta.total).toBe(2);
-    expect((await request(app).get('/api/products?brand=eltech-engineers')).body.meta.total).toBe(2);
+    expect((await request(app).get('/api/products?brand=datchi')).body.meta.total).toBe(2);
     expect((await request(app).get('/api/products?featured=true')).body.data).toHaveLength(1);
     const pop = await request(app).get('/api/products?sort=popular');
     expect(pop.body.data[0].slug).toBe('quat-ion-dep');
@@ -89,7 +89,7 @@ describe('public API', () => {
     expect(r.status).toBe(200);
     expect(r.body.data.viewCount).toBe(6);
     expect(r.body.data.related.map((p: { slug: string }) => p.slug)).toEqual(['thanh-tam-xa-a2']);
-    expect(r.body.data.brand.slug).toBe('eltech-engineers');
+    expect(r.body.data.brand.slug).toBe('datchi');
     expect((await request(app).get('/api/products/hang-nhap')).status).toBe(404);
   });
 

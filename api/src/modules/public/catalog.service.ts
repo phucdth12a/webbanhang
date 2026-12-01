@@ -28,14 +28,26 @@ export async function subtreeIds(rootId: Types.ObjectId | string): Promise<Types
 }
 
 export async function categoriesWithCount() {
-  const cats = await Category.find({ isActive: true }).sort({ order: 1, name: 1 }).lean();
-  const out = [];
+  // 2 query thay vì 2 query/danh mục: tính cây con và đếm sản phẩm (distinct) trong bộ nhớ
+  const [cats, products] = await Promise.all([
+    Category.find({ isActive: true }).sort({ order: 1, name: 1 }).lean(),
+    Product.find({ status: 'published' }).select('categories').lean(),
+  ]);
+  const children = new Map<string, string[]>();
   for (const c of cats) {
-    const ids = await subtreeIds(c._id);
-    const productCount = await Product.countDocuments({ status: 'published', categories: { $in: ids } });
-    out.push({ ...c, id: String(c._id), productCount });
+    if (c.parent) children.set(String(c.parent), [...(children.get(String(c.parent)) ?? []), String(c._id)]);
   }
-  return out;
+  const subtree = (rootId: string) => {
+    const ids = new Set<string>([rootId]);
+    const queue = [rootId];
+    while (queue.length) for (const k of children.get(queue.shift()!) ?? []) if (!ids.has(k)) (ids.add(k), queue.push(k));
+    return ids;
+  };
+  return cats.map((c) => {
+    const ids = subtree(String(c._id));
+    const productCount = products.filter((p) => (p.categories ?? []).some((cid) => ids.has(String(cid)))).length;
+    return { ...c, id: String(c._id), productCount };
+  });
 }
 
 export async function categoryTree() {
