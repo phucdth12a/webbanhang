@@ -5,6 +5,7 @@ const nextConfig = {
   trailingSlash: true,
   images: {
     remotePatterns: [
+      { protocol: 'https', hostname: 'res.cloudinary.com' },
       {
         protocol: apiUrl.protocol.replace(':', ''),
         hostname: apiUrl.hostname,

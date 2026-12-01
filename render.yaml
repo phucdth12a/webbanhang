@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: khutinhdien-api
+    runtime: node
+    plan: free
+    rootDir: api
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false # vd: https://web.vercel.app,https://admin.vercel.app
+      - key: PUBLIC_URL
+        sync: false # URL của service này trên Render
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: CLOUDINARY_FOLDER
+        value: khutinhdien
+      - key: WEB_REVALIDATE_URL
+        sync: false # https://<web>.vercel.app/api/revalidate/
+      - key: WEB_REVALIDATE_SECRET
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
