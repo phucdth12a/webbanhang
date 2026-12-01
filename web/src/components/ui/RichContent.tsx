@@ -1,13 +1,33 @@
-import DOMPurify from 'isomorphic-dompurify';
+import sanitizeHtml from 'sanitize-html';
 import { cn } from '@/lib/utils';
 
 /** Render HTML từ CMS an toàn (sanitize) với style typography. */
 export function sanitize(html: string): string {
-  return DOMPurify.sanitize(html, {
-    USE_PROFILES: { html: true },
-    ADD_ATTR: ['target'],
-    FORBID_TAGS: ['style', 'script', 'iframe', 'form'],
-    FORBID_ATTR: ['onerror', 'onclick', 'onload'],
+  return sanitizeHtml(html, {
+    allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img', 'h1', 'h2', 'span', 'figure', 'figcaption', 'u', 'mark'],
+    allowedAttributes: {
+      '*': ['style', 'class', 'id', 'title'],
+      a: ['href', 'name', 'target', 'rel'],
+      img: ['src', 'srcset', 'alt', 'width', 'height', 'loading'],
+      td: ['colspan', 'rowspan'],
+      th: ['colspan', 'rowspan'],
+    },
+    allowedStyles: {
+      '*': {
+        color: [/^[#\w(),.%\s-]+$/],
+        'background-color': [/^[#\w(),.%\s-]+$/],
+        'text-align': [/^(left|right|center|justify)$/],
+        'font-weight': [/^[\w]+$/],
+        'font-size': [/^[\d.]+(px|pt|em|rem|%)$/],
+        'line-height': [/^[\d.]+(px|pt|em|rem|%)?$/],
+        padding: [/^[\d.\spxemrt%-]+$/],
+        margin: [/^[\d.\spxemrt%-]+$/],
+        'border-left': [/^[\w#(),.%\s-]+$/],
+        'border-radius': [/^[\d.\spxemrt%-]+$/],
+      },
+    },
+    allowedSchemes: ['http', 'https', 'mailto', 'tel'],
+    allowedSchemesByTag: { img: ['http', 'https', 'data'] },
   });
 }
 
