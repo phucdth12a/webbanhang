@@ -91,12 +91,12 @@ export default function AdminLayout() {
     <Layout style={{ minHeight: '100vh' }}>
       <Sider theme="dark" width={250} collapsible collapsed={collapsed} onCollapse={setCollapsed} breakpoint="lg" style={{ position: 'sticky', top: 0, height: '100vh', overflow: 'auto' }}>
         <div style={{ color: '#fff', padding: '18px 16px', fontWeight: 800, fontSize: collapsed ? 14 : 16, whiteSpace: 'nowrap', textAlign: collapsed ? 'center' : 'left' }}>
-          {collapsed ? 'KTĐ' : 'Khử Tĩnh Điện'}
+          {collapsed ? 'SB' : 'Shana Belting'}
         </div>
         <Menu theme="dark" mode="inline" items={items} selectedKeys={selected} defaultOpenKeys={openKeys} key={openKeys.join()} />
       </Sider>
       <Layout>
-        <Header style={{ background: '#fff', padding: '0 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #eef1f7' }}>
+        <Header style={{ background: '#fff', padding: '0 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #F4F1EE' }}>
           <Breadcrumb items={crumbs} />
           <Space size="middle">
             <a href={import.meta.env.VITE_WEB_URL || 'http://localhost:3000'} target="_blank" rel="noreferrer"><LinkOutlined /> Xem website</a>
@@ -111,7 +111,7 @@ export default function AdminLayout() {
               }}
             >
               <Space style={{ cursor: 'pointer' }}>
-                <Avatar style={{ background: '#155BB8' }} icon={<UserOutlined />} />
+                <Avatar style={{ background: '#E8742A' }} icon={<UserOutlined />} />
                 <span>
                   <Typography.Text strong>{user?.name}</Typography.Text>
                   <Typography.Text type="secondary" style={{ marginLeft: 6, fontSize: 12 }}>{user?.role === 'admin' ? 'Admin' : 'Biên tập'}</Typography.Text>

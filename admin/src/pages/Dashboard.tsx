@@ -37,8 +37,8 @@ export default function Dashboard() {
   return (
     <div style={{ display: 'grid', gap: 16 }}>
       <Row gutter={[16, 16]}>
-        {stat('Tổng sản phẩm', d.totalProducts, <ShoppingOutlined />, '#155BB8', '/products')}
-        {stat('Danh mục', d.totalCategories, <AppstoreOutlined />, '#0284c7', '/categories')}
+        {stat('Tổng sản phẩm', d.totalProducts, <ShoppingOutlined />, '#E8742A', '/products')}
+        {stat('Danh mục', d.totalCategories, <AppstoreOutlined />, '#C95F1B', '/categories')}
         {stat('Lead mới hôm nay', d.leadsToday, <BellOutlined />, '#d46b08', '/leads')}
         {stat('Lead 30 ngày', d.leads30d, <CalendarOutlined />, '#389e0d', '/leads')}
       </Row>
@@ -47,11 +47,11 @@ export default function Dashboard() {
         <div style={{ height: 280 }}>
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={d.leadsByDay} margin={{ top: 8, right: 16, left: -16, bottom: 0 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#eef1f7" />
+              <CartesianGrid strokeDasharray="3 3" stroke="#F4F1EE" />
               <XAxis dataKey="date" tickFormatter={(v: string) => dayjs(v).format('DD/MM')} interval={4} fontSize={12} />
               <YAxis allowDecimals={false} fontSize={12} />
               <Tooltip labelFormatter={(v) => dayjs(String(v)).format('DD/MM/YYYY')} formatter={(v) => [v, 'Lead']} />
-              <Line type="monotone" dataKey="count" stroke="#155BB8" strokeWidth={2.5} dot={{ r: 2 }} activeDot={{ r: 5 }} />
+              <Line type="monotone" dataKey="count" stroke="#E8742A" strokeWidth={2.5} dot={{ r: 2 }} activeDot={{ r: 5 }} />
             </LineChart>
           </ResponsiveContainer>
         </div>

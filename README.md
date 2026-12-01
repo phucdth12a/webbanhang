@@ -1,6 +1,6 @@
-# Clone khutinhdien.natafu.vn
+# Shana Belting (shanabelts.com)
 
-Website catalog thiết bị khử tĩnh điện (không giỏ hàng, giá "Liên hệ", chuyển đổi bằng form báo giá/liên hệ).
+Website catalog dây curoa / dây đai công nghiệp (không giỏ hàng, giá "Liên hệ", chuyển đổi bằng form báo giá/liên hệ).
 Chi tiết kế hoạch: xem [ROADMAP.md](ROADMAP.md).
 
 ## Kiến trúc

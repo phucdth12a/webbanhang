@@ -24,8 +24,8 @@ export const HOME_SECTION_DEFAULTS: HomeSectionDefault[] = [
     key: 'cta',
     type: 'cta_band',
     order: 4,
-    title: 'HỖ TRỢ KHẢO SÁT & ĐO ĐẠC HIỆN TRƯỜNG 24/7',
-    subtitle: 'Bạn Cần Tư Vấn Khắc Phục Tĩnh Điện Cho Dây Chuyền?',
+    title: 'HỖ TRỢ KHÁCH HÀNG 24/7',
+    subtitle: 'Bạn Cần Tư Vấn Chọn Dây Đai?',
     data: {
       buttons: [
         { label: 'Hotline', url: 'tel:', style: 'white' },
@@ -44,8 +44,8 @@ export const HOME_SECTION_DEFAULTS: HomeSectionDefault[] = [
     key: 'brand',
     type: 'brand_block',
     order: 6,
-    title: 'THƯƠNG HIỆU ELTECH ENGINEERS (ẤN ĐỘ)',
-    data: { brandSlug: 'eltech-engineers', limit: 5 },
+    title: 'THƯƠNG HIỆU NỔI BẬT',
+    data: { brandSlug: 'datchi', limit: 5 },
   },
   {
     key: 'applications',
@@ -58,7 +58,7 @@ export const HOME_SECTION_DEFAULTS: HomeSectionDefault[] = [
     key: 'faq',
     type: 'faq',
     order: 8,
-    title: 'Câu hỏi thường gặp về khử tĩnh điện',
+    title: 'Câu hỏi thường gặp',
     data: { group: 'home', limit: 5 },
   },
 ];

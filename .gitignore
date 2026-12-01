@@ -15,3 +15,4 @@ coverage/
 .cache/
 database/seed-data/images/
 backups/
+.cache-shana/

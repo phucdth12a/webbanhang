@@ -56,7 +56,7 @@ export default function SortModal({ open, onClose, endpoint, label, filter, titl
               next.splice(to, 0, next.splice(from, 1)[0]);
               setOrder(next);
             }}
-            renderRow={(i) => <div style={{ padding: '6px 10px', border: '1px solid #e5edf5', borderRadius: 6, marginBottom: 6 }}>{label(items[i])}</div>}
+            renderRow={(i) => <div style={{ padding: '6px 10px', border: '1px solid #ECE8E4', borderRadius: 6, marginBottom: 6 }}>{label(items[i])}</div>}
           />
         ) : (
           <p>Không có mục nào để sắp xếp.</p>

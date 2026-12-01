@@ -2,12 +2,13 @@
   "name": "khutinhdien-database",
   "version": "1.0.0",
   "scripts": {
-    "crawl": "tsx scripts/crawl.ts",
-    "crawl:fresh": "tsx scripts/crawl.ts --fresh",
+    "crawl": "tsx scripts/crawl-shana.ts",
+    "crawl:fresh": "tsx scripts/crawl-shana.ts --fresh",
     "seed": "tsx scripts/seed.ts",
     "seed:fresh": "tsx scripts/seed.ts --fresh",
     "backup": "bash scripts/backup.sh",
-    "restore": "bash scripts/restore.sh"
+    "restore": "bash scripts/restore.sh",
+    "crawl:natafu": "tsx scripts/crawl-natafu.ts"
   },
   "type": "module",
   "dependencies": {

@@ -81,7 +81,7 @@ export default function MediaLibrary({ open, onClose, onSelect, multiple }: Prop
             {list.data.data.map((m) => {
               const sel = picked.some((x) => x._id === m._id);
               return (
-                <button key={m._id} type="button" onClick={() => toggle(m)} title={m.filename} style={{ padding: 0, border: `3px solid ${sel ? '#155BB8' : 'transparent'}`, borderRadius: 8, overflow: 'hidden', cursor: 'pointer', background: '#f5f5f5', aspectRatio: '1' }}>
+                <button key={m._id} type="button" onClick={() => toggle(m)} title={m.filename} style={{ padding: 0, border: `3px solid ${sel ? '#E8742A' : 'transparent'}`, borderRadius: 8, overflow: 'hidden', cursor: 'pointer', background: '#f5f5f5', aspectRatio: '1' }}>
                   <img src={m.url} alt={m.alt || m.filename} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                 </button>
               );

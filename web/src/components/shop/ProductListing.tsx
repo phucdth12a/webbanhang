@@ -56,7 +56,7 @@ export default async function ProductListing({ title, basePath, categorySlug, de
         </Container>
       </div>
       <Container className="py-8 md:py-12">
-        <h1 className="mb-2 text-[26px] font-extrabold uppercase leading-tight text-[#0e2a47] md:text-[32px]">{title}</h1>
+        <h1 className="mb-2 text-[26px] font-extrabold uppercase leading-tight text-[#2B2B2B] md:text-[32px]">{title}</h1>
         {description && <RichContent html={description} className="mb-4 prose-p:text-slate-600" />}
 
         <div className="grid gap-8 lg:grid-cols-[260px_1fr]">

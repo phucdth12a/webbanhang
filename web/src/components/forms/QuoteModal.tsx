@@ -41,7 +41,7 @@ export default function QuoteModal({ productRef, productName, interestOptions, l
             <button ref={closeRef} type="button" aria-label="Đóng" onClick={() => setOpen(false)} className="absolute right-3 top-3 rounded-full p-2 hover:bg-soft">
               <X size={20} />
             </button>
-            <h2 className="mb-1 pr-8 text-xl font-extrabold text-[#0e2a47]">Yêu cầu báo giá</h2>
+            <h2 className="mb-1 pr-8 text-xl font-extrabold text-[#2B2B2B]">Yêu cầu báo giá</h2>
             <p className="mb-5 text-sm text-slate-600">{productName}</p>
             <LeadForm type="quote" productRef={productRef} productName={productName} interestOptions={interestOptions} successMessage={successMessage} />
           </div>

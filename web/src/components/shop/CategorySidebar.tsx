@@ -43,7 +43,7 @@ export default function CategorySidebar(props: Props) {
     <>
       {/* Desktop */}
       <aside className="hidden lg:block">
-        <h2 className="mb-3 border-b-2 border-primary pb-2 text-[15px] font-extrabold uppercase text-[#0e2a47]">Danh mục sản phẩm</h2>
+        <h2 className="mb-3 border-b-2 border-primary pb-2 text-[15px] font-extrabold uppercase text-[#2B2B2B]">Danh mục sản phẩm</h2>
         <List {...props} />
       </aside>
 
@@ -55,7 +55,7 @@ export default function CategorySidebar(props: Props) {
         <div onClick={() => setOpen(false)} className={cn('absolute inset-0 bg-dark/60 transition-opacity', open ? 'opacity-100' : 'opacity-0')} />
         <div className={cn('absolute left-0 top-0 h-full w-[86%] max-w-[340px] overflow-y-auto bg-white p-4 shadow-2xl transition-transform duration-300', open ? 'translate-x-0' : '-translate-x-full')}>
           <div className="mb-3 flex items-center justify-between border-b-2 border-primary pb-2">
-            <h2 className="text-[15px] font-extrabold uppercase text-[#0e2a47]">Danh mục sản phẩm</h2>
+            <h2 className="text-[15px] font-extrabold uppercase text-[#2B2B2B]">Danh mục sản phẩm</h2>
             <button type="button" aria-label="Đóng" onClick={() => setOpen(false)} className="p-1">
               <X size={20} />
             </button>

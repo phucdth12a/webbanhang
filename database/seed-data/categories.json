@@ -1,159 +1,572 @@
 [
   {
-    "name": "Thanh Khử Tĩnh Điện",
-    "slug": "thanh-khu-tinh-dien",
-    "description": "Các dòng thanh khử tĩnh điện công nghiệp 24VDC, thông minh tầm xa NEO series, thanh khử tầm ngắn và thanh khử thổi khí.",
-    "image": "images/upload-1541431195187.jpg",
+    "name": "Timing Belts",
+    "slug": "timing-belts",
+    "description": "",
+    "image": "images/upload-1538054306872.png",
     "parent": null,
     "order": 0,
     "isActive": true,
     "showOnHome": true,
-    "homeSummary": "Tầm xa NEO 12/20/30 & tầm ngắn 3024L",
+    "homeSummary": "Dây Đai Răng 1 Mặt · Dây Đai Răng 2 Mặt · Dây Dai PU/ Rubber",
     "seo": {
-      "metaTitle": "Thanh Khử Tĩnh Điện - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Các dòng thanh khử tĩnh điện công nghiệp 24VDC, thông minh tầm xa NEO series, thanh khử tầm ngắn và thanh khử thổi khí.",
-      "ogImage": "images/upload-1541431195187.jpg"
+      "metaTitle": "Timing Belts - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1538054306872.png"
     }
   },
   {
-    "name": "Quạt & Khí Nén Khử Tĩnh Điện",
-    "slug": "quat-khi-nen-khu-tinh-dien",
-    "description": "Quạt thổi ion, dao hơi ion hóa và súng khí khử tĩnh điện, làm sạch bụi bẩn trên linh kiện và bề mặt sản phẩm.",
-    "image": "images/upload-1542075687546.jpg",
+    "name": "Dây Đai Răng 1 Mặt",
+    "slug": "day-dai-rang-1-mat",
+    "description": "",
+    "image": "images/upload-1538144018755.png",
+    "parent": "timing-belts",
+    "order": 0,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai Răng 1 Mặt - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1538144018755.png"
+    }
+  },
+  {
+    "name": "Dây Đai Răng 2 Mặt",
+    "slug": "day-dai-rang-2-mat",
+    "description": "",
+    "image": "images/upload-1539686240968.png",
+    "parent": "timing-belts",
+    "order": 1,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai Răng 2 Mặt - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539686240968.png"
+    }
+  },
+  {
+    "name": "Dây Dai PU/ Rubber",
+    "slug": "day-dai-pu-rubber",
+    "description": "",
+    "image": "images/upload-1539697395768.png",
+    "parent": "timing-belts",
+    "order": 2,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Dai PU/ Rubber - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539697395768.png"
+    }
+  },
+  {
+    "name": "Dây Đai Open End - Rubber/PU",
+    "slug": "day-dai-open-end-rubberpu",
+    "description": "",
+    "image": "images/upload-1539700558460.png",
+    "parent": "timing-belts",
+    "order": 3,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai Open End - Rubber/PU - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539700558460.png"
+    }
+  },
+  {
+    "name": "Dây Đai POLY Flex",
+    "slug": "day-dai-poly-flex",
+    "description": "",
+    "image": "images/upload-1539750513570.png",
+    "parent": "timing-belts",
+    "order": 4,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai POLY Flex - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539750513570.png"
+    }
+  },
+  {
+    "name": "Dây Đai Variable",
+    "slug": "day-dai-variable",
+    "description": "",
+    "image": "images/upload-1539751554282.png",
+    "parent": "timing-belts",
+    "order": 5,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai Variable - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539751554282.png"
+    }
+  },
+  {
+    "name": "Dây Đai GT Polychain",
+    "slug": "day-dai-gt-polychain",
+    "description": "",
+    "image": "images/upload-1539773752381.png",
+    "parent": "timing-belts",
+    "order": 6,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai GT Polychain - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539773752381.png"
+    }
+  },
+  {
+    "name": "Dây Đai Răng 3m/5m/8m/14m",
+    "slug": "day-dai-rang-3m5m8m14m",
+    "description": "",
+    "image": "images/upload-1541428399797.jpg",
+    "parent": "timing-belts",
+    "order": 7,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai Răng 3m/5m/8m/14m - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1541428399797.jpg"
+    }
+  },
+  {
+    "name": "V Belts",
+    "slug": "v-belts",
+    "description": "Shana Belting chuyên cung ứng dây đai răng thương hiệu DATCHI đến từ Ấn Độ đạt tiêu chuẩn EU và có mặt trên thị trường thế giới hơn 35 năm qua",
+    "image": "images/upload-1539675644366.jpg",
     "parent": null,
     "order": 1,
     "isActive": true,
     "showOnHome": true,
-    "homeSummary": "Quạt 2010/2052, dao hơi & súng 4125",
+    "homeSummary": "V Belt Tốc Độ Biến Đổi · V Belt Cổ Điển · V Belt Lục Giác",
     "seo": {
-      "metaTitle": "Quạt & Khí Nén Khử Tĩnh Điện - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Quạt thổi ion, dao hơi ion hóa và súng khí khử tĩnh điện, làm sạch bụi bẩn trên linh kiện và bề mặt sản phẩm.",
-      "ogImage": "images/upload-1542075687546.jpg"
+      "metaTitle": "V Belts - Shana Belting",
+      "metaDescription": "Shana Belting chuyên cung ứng dây đai răng thương hiệu DATCHI đến từ Ấn Độ đạt tiêu chuẩn EU và có mặt trên thị trường thế giới hơn 35 năm qua",
+      "ogImage": "images/upload-1539675644366.jpg"
     }
   },
   {
-    "name": "Thiết Bị Khử Tĩnh Điện Chống Cháy Nổ (ATEX)",
-    "slug": "thiet-bi-khu-tinh-dien-chay-no",
-    "description": "Thiết bị khử tĩnh điện và máy đo đạt chứng nhận an toàn phòng chống cháy nổ ATEX cho môi trường dung môi, in ống đồng, phòng pha sơn.",
-    "image": "images/upload-1541227473991.jpg",
+    "name": "V Belt Tốc Độ Biến Đổi",
+    "slug": "v-belt-toc-do-bien-doi",
+    "description": "",
+    "image": "images/upload-1539960864745.jpg",
+    "parent": "v-belts",
+    "order": 0,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "V Belt Tốc Độ Biến Đổi - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539960864745.jpg"
+    }
+  },
+  {
+    "name": "V Belt Cổ Điển",
+    "slug": "v-belt-co-dien",
+    "description": "",
+    "image": "images/upload-1539958893120.jpg",
+    "parent": "v-belts",
+    "order": 1,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "V Belt Cổ Điển - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539958893120.jpg"
+    }
+  },
+  {
+    "name": "V Belt Lục Giác",
+    "slug": "v-belt-luc-giac",
+    "description": "",
+    "image": "images/upload-1539959669255.jpg",
+    "parent": "v-belts",
+    "order": 2,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "V Belt Lục Giác - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539959669255.jpg"
+    }
+  },
+  {
+    "name": "Dây Đai V Nhiều Dãi",
+    "slug": "day-dai-v-nhieu-dai",
+    "description": "",
+    "image": "images/upload-1540002480106.jpg",
+    "parent": "v-belts",
+    "order": 3,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai V Nhiều Dãi - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1540002480106.jpg"
+    }
+  },
+  {
+    "name": "V Belt Hẹp",
+    "slug": "v-belt-hep",
+    "description": "",
+    "image": "images/upload-1540003256345.jpg",
+    "parent": "v-belts",
+    "order": 4,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "V Belt Hẹp - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1540003256345.jpg"
+    }
+  },
+  {
+    "name": "Special Coated Belts",
+    "slug": "special-coated-belts",
+    "description": "Shana Belting chuyên cung ứng dây đai răng thương hiệu DATCHI đến từ Ấn Độ đạt tiêu chuẩn EU và có mặt trên thị trường thế giới hơn 35 năm qua.",
+    "image": "images/upload-1539675996552.png",
     "parent": null,
     "order": 2,
     "isActive": true,
     "showOnHome": true,
-    "homeSummary": "Thanh EX 1250, máy đo EX 715",
+    "homeSummary": "Dây Đai Đặc Biệt Dây Chuyền Đóng Gói · Dây Đai Ngành Công Nghiệp Thủy Tinh Và Thực Phẩm · Dây Đai Đặc Biệt",
     "seo": {
-      "metaTitle": "Thiết Bị Khử Tĩnh Điện Chống Cháy Nổ (ATEX) - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Thiết bị khử tĩnh điện và máy đo đạt chứng nhận an toàn phòng chống cháy nổ ATEX cho môi trường dung môi, in ống đồng, phòng pha sơn.",
-      "ogImage": "images/upload-1541227473991.jpg"
+      "metaTitle": "Special Coated Belts - Shana Belting",
+      "metaDescription": "Shana Belting chuyên cung ứng dây đai răng thương hiệu DATCHI đến từ Ấn Độ đạt tiêu chuẩn EU và có mặt trên thị trường thế giới hơn 35 năm qua.",
+      "ogImage": "images/upload-1539675996552.png"
     }
   },
   {
-    "name": "Thiết Bị Đo & Kiểm Tra Tĩnh Điện",
-    "slug": "thiet-bi-do-tinh-dien",
-    "description": "Máy đo tĩnh điện cầm tay 715, EX715, máy đo điện trở bề mặt 740, thiết bị kiểm tra hoạt động thanh khử tĩnh điện 720.",
-    "image": "images/upload-1543416431772.jpg",
+    "name": "Dây Đai Đặc Biệt Dây Chuyền Đóng Gói",
+    "slug": "day-dai-dac-biet-day-chuyen-dong-goi",
+    "description": "Shana Belting chuyên cung ứng dây đai răng thương hiệu DATCHI đến từ Ấn Độ đạt tiêu chuẩn EU và có mặt trên thị trường thế giới hơn 35 năm qua",
+    "image": "images/upload-1539870996932.jpg",
+    "parent": "special-coated-belts",
+    "order": 0,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai Đặc Biệt Dây Chuyền Đóng Gói - Shana Belting",
+      "metaDescription": "Shana Belting chuyên cung ứng dây đai răng thương hiệu DATCHI đến từ Ấn Độ đạt tiêu chuẩn EU và có mặt trên thị trường thế giới hơn 35 năm qua",
+      "ogImage": "images/upload-1539870996932.jpg"
+    }
+  },
+  {
+    "name": "Dây Đai Ngành Công Nghiệp Thủy Tinh Và Thực Phẩm",
+    "slug": "day-dai-nganh-cong-nghiep-thuy-tinh-va-thuc-pham",
+    "description": "Dây đai PU và đai V được sản xuất trong các hợp chất khác nhau. Việc lựa chọn vật liệu phải dựa trên các yêu cầu ứng dụng. Khả năng tan chảy tuyệt vời của vật liệu cho phép hàn dễ dàng để có được đai vô tận.",
+    "image": "images/upload-1539871829711.jpg",
+    "parent": "special-coated-belts",
+    "order": 1,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai Ngành Công Nghiệp Thủy Tinh Và Thực Phẩm - Shana Belting",
+      "metaDescription": "Dây đai PU và đai V được sản xuất trong các hợp chất khác nhau. Việc lựa chọn vật liệu phải dựa trên các yêu cầu ứng dụng. Khả năng tan chảy tuyệt vời của vật l",
+      "ogImage": "images/upload-1539871829711.jpg"
+    }
+  },
+  {
+    "name": "Dây Đai Đặc Biệt",
+    "slug": "day-dai-dac-biet",
+    "description": "",
+    "parent": "special-coated-belts",
+    "order": 2,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Dây Đai Đặc Biệt - Shana Belting",
+      "metaDescription": ""
+    }
+  },
+  {
+    "name": "Pulleys",
+    "slug": "pulleys",
+    "description": "Shana Belting chuyên cung ứng PULLEYS các loại đạt tiêu chuẩn EU và có mặt trên thị trường thế giới hơn 35 năm qua.",
+    "image": "images/upload-1539676636008.jpg",
     "parent": null,
     "order": 3,
     "isActive": true,
     "showOnHome": true,
-    "homeSummary": "Máy đo 715, đo điện trở 740",
+    "homeSummary": "Pulleys Đặc Biệt · Pulleys Nhỏ Tiêu Chuẩn T2.5 · Pulleys Nhôm T5 - At5 - T10 - At10",
     "seo": {
-      "metaTitle": "Thiết Bị Đo & Kiểm Tra Tĩnh Điện - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Máy đo tĩnh điện cầm tay 715, EX715, máy đo điện trở bề mặt 740, thiết bị kiểm tra hoạt động thanh khử tĩnh điện 720.",
-      "ogImage": "images/upload-1543416431772.jpg"
+      "metaTitle": "Pulleys - Shana Belting",
+      "metaDescription": "Shana Belting chuyên cung ứng PULLEYS các loại đạt tiêu chuẩn EU và có mặt trên thị trường thế giới hơn 35 năm qua.",
+      "ogImage": "images/upload-1539676636008.jpg"
     }
   },
   {
-    "name": "Sản Phẩm Tự Ion Hóa",
-    "slug": "san-pham-tu-ion-hoa",
-    "description": "Dây đồng khử tĩnh điện Tinsel 801, dây sợi dẫn điện 850/850E, chổi than khử tĩnh điện 101/201/660 không cần nguồn điện.",
-    "image": "images/upload-1542208857771.jpg",
+    "name": "Pulleys Đặc Biệt",
+    "slug": "pulleys-dac-biet",
+    "description": "",
+    "image": "images/upload-1540004436107.jpg",
+    "parent": "pulleys",
+    "order": 0,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Pulleys Đặc Biệt - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1540004436107.jpg"
+    }
+  },
+  {
+    "name": "Pulleys Nhỏ Tiêu Chuẩn T2.5",
+    "slug": "pulleys-nho-tieu-chuan-t25",
+    "description": "",
+    "image": "images/upload-1540006627719.jpg",
+    "parent": "pulleys",
+    "order": 1,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Pulleys Nhỏ Tiêu Chuẩn T2.5 - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1540006627719.jpg"
+    }
+  },
+  {
+    "name": "Pulleys Nhôm T5 - At5 - T10 - At10",
+    "slug": "pulleys-nhom-t5-at5-t10-at10",
+    "description": "",
+    "image": "images/upload-1540007927502.jpg",
+    "parent": "pulleys",
+    "order": 2,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Pulleys Nhôm T5 - At5 - T10 - At10 - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1540007927502.jpg"
+    }
+  },
+  {
+    "name": "Pulleys Nhôm MXL - XL - L",
+    "slug": "pulleys-nhom-mxl-xl-l",
+    "description": "",
+    "image": "images/upload-1540008858081.jpg",
+    "parent": "pulleys",
+    "order": 3,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Pulleys Nhôm MXL - XL - L - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1540008858081.jpg"
+    }
+  },
+  {
+    "name": "Pulleys H/Htd/Std 3m - 5m - 8m",
+    "slug": "pulleys-hhtdstd-3m-5m-8m",
+    "description": "",
+    "image": "images/upload-1540010114122.jpg",
+    "parent": "pulleys",
+    "order": 4,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Pulleys H/Htd/Std 3m - 5m - 8m - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1540010114122.jpg"
+    }
+  },
+  {
+    "name": "Conveyor Belts",
+    "slug": "conveyor-belts",
+    "description": "",
+    "image": "images/upload-1539933959329.jpg",
     "parent": null,
     "order": 4,
     "isActive": true,
     "showOnHome": true,
-    "homeSummary": "Dây đồng Tinsel 801, dây dẫn 850",
+    "homeSummary": "Băng Tải Dây Đai Thép Chống Rách · Băng Tải Dây Thép · Băng Tải Chịu Lạnh",
     "seo": {
-      "metaTitle": "Sản Phẩm Tự Ion Hóa - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Dây đồng khử tĩnh điện Tinsel 801, dây sợi dẫn điện 850/850E, chổi than khử tĩnh điện 101/201/660 không cần nguồn điện.",
-      "ogImage": "images/upload-1542208857771.jpg"
+      "metaTitle": "Conveyor Belts - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539933959329.jpg"
     }
   },
   {
-    "name": "Hệ Thống Nạp Điện Tạm Thời",
-    "slug": "he-thong-nap-dien-tam-thoi",
-    "description": "Bộ phát tĩnh điện Ionfix, 7333, 7360 và thanh phát điện cực nạp tĩnh điện dính tạm thời trong ép khuôn IML, đóng gói màng ghép.",
-    "image": "images/upload-1543407823694.jpg",
+    "name": "Băng Tải Dây Đai Thép Chống Rách",
+    "slug": "bang-tai-day-dai-thep-chong-rach",
+    "description": "Shana Belting chuyên cung ứng băng tải thương hiệu THREE – V đạt tiêu chuẩn EU và được ưa chuộng nhiều thị trường trên thế giới",
+    "image": "images/upload-1539868765125.jpg",
+    "parent": "conveyor-belts",
+    "order": 0,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Dây Đai Thép Chống Rách - Shana Belting",
+      "metaDescription": "Shana Belting chuyên cung ứng băng tải thương hiệu THREE – V đạt tiêu chuẩn EU và được ưa chuộng nhiều thị trường trên thế giới",
+      "ogImage": "images/upload-1539868765125.jpg"
+    }
+  },
+  {
+    "name": "Băng Tải Dây Thép",
+    "slug": "bang-tai-day-thep",
+    "description": "Shana Belting chuyên cung ứng băng tải thương hiệu THREE – V đạt tiêu chuẩn EU và được ưa chuộng nhiều thị trường trên thế giới",
+    "image": "images/upload-1539915672084.jpg",
+    "parent": "conveyor-belts",
+    "order": 1,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Dây Thép - Shana Belting",
+      "metaDescription": "Shana Belting chuyên cung ứng băng tải thương hiệu THREE – V đạt tiêu chuẩn EU và được ưa chuộng nhiều thị trường trên thế giới",
+      "ogImage": "images/upload-1539915672084.jpg"
+    }
+  },
+  {
+    "name": "Băng Tải Chịu Lạnh",
+    "slug": "bang-tai-chiu-lanh",
+    "description": "Dây chuyền băng tải chịu lạnh được thiết kế đặc biệt để truyền tải trong các vật liệu lạnh hoặc làm việc ở các vùng lạnh bên ngoài, vẫn có thể giữ cho việc truyền đạt vật liệu trong điều kiện môi trường -60 ℃ một cách bình thường",
+    "image": "images/upload-1539921306007.jpg",
+    "parent": "conveyor-belts",
+    "order": 2,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Chịu Lạnh - Shana Belting",
+      "metaDescription": "Dây chuyền băng tải chịu lạnh được thiết kế đặc biệt để truyền tải trong các vật liệu lạnh hoặc làm việc ở các vùng lạnh bên ngoài, vẫn có thể giữ cho việc truy",
+      "ogImage": "images/upload-1539921306007.jpg"
+    }
+  },
+  {
+    "name": "Băng Tải Chịu Nhiệt Cao",
+    "slug": "bang-tai-chiu-nhiet-cao",
+    "description": "Dây chuyền băng tải chịu nhiệt được thiết kế đặc biệt để truyền đạt vật liệu nhiệt độ cao, có sức chịu đựng nhiệt tuyệt vời, và vẫn có thể giữ tuổi thọ băng tải tuyệt vời dưới môi trường khắc nghiệt trong môi trường nhiệt độ cao",
+    "image": "images/upload-1539921962049.jpg",
+    "parent": "conveyor-belts",
+    "order": 3,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Chịu Nhiệt Cao - Shana Belting",
+      "metaDescription": "Dây chuyền băng tải chịu nhiệt được thiết kế đặc biệt để truyền đạt vật liệu nhiệt độ cao, có sức chịu đựng nhiệt tuyệt vời, và vẫn có thể giữ tuổi thọ băng tải",
+      "ogImage": "images/upload-1539921962049.jpg"
+    }
+  },
+  {
+    "name": "Băng Tải Vải CFW",
+    "slug": "bang-tai-vai-cfw",
+    "description": "",
+    "parent": "conveyor-belts",
+    "order": 4,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Vải CFW - Shana Belting",
+      "metaDescription": ""
+    }
+  },
+  {
+    "name": "Băng Tải Chịu Dầu",
+    "slug": "bang-tai-chiu-dau",
+    "description": "",
+    "parent": "conveyor-belts",
+    "order": 5,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Chịu Dầu - Shana Belting",
+      "metaDescription": ""
+    }
+  },
+  {
+    "name": "Băng Tải Cảm Biến",
+    "slug": "bang-tai-cam-bien",
+    "description": "Tính năng Băng tải cảm biến: Hệ thống bảo vệ vành đai thụ động phổ biến nhất là các vòng cảm ứng / cuộn dây kết hợp với các máy phát và máy thu bên ngoài",
+    "image": "images/upload-1539949510710.jpg",
+    "parent": "conveyor-belts",
+    "order": 6,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Cảm Biến - Shana Belting",
+      "metaDescription": "Tính năng Băng tải cảm biến: Hệ thống bảo vệ vành đai thụ động phổ biến nhất là các vòng cảm ứng / cuộn dây kết hợp với các máy phát và máy thu bên ngoài",
+      "ogImage": "images/upload-1539949510710.jpg"
+    }
+  },
+  {
+    "name": "Băng Tải Chịu Hóa Chất",
+    "slug": "bang-tai-chiu-hoa-chat",
+    "description": "",
+    "image": "images/upload-1539950173087.jpg",
+    "parent": "conveyor-belts",
+    "order": 7,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Chịu Hóa Chất - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539950173087.jpg"
+    }
+  },
+  {
+    "name": "Băng Tải Ống",
+    "slug": "bang-tai-ong",
+    "description": "",
+    "image": "images/upload-1539951653541.jpg",
+    "parent": "conveyor-belts",
+    "order": 8,
+    "isActive": true,
+    "showOnHome": false,
+    "homeSummary": "",
+    "seo": {
+      "metaTitle": "Băng Tải Ống - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1539951653541.jpg"
+    }
+  },
+  {
+    "name": "Belts Ngành Đóng Gói Bao Bì",
+    "slug": "belts-nganh-dong-goi-bao-bi",
+    "description": "",
+    "image": "images/upload-1541402458281.jpg",
     "parent": null,
     "order": 5,
     "isActive": true,
     "showOnHome": true,
-    "homeSummary": "Máy phát Ionfix, 7333/7360",
+    "homeSummary": "",
     "seo": {
-      "metaTitle": "Hệ Thống Nạp Điện Tạm Thời - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Bộ phát tĩnh điện Ionfix, 7333, 7360 và thanh phát điện cực nạp tĩnh điện dính tạm thời trong ép khuôn IML, đóng gói màng ghép.",
-      "ogImage": "images/upload-1543407823694.jpg"
-    }
-  },
-  {
-    "name": "Nguồn Cung Cấp Cao Áp & Phụ Kiện",
-    "slug": "nguon-cung-cap-cao-ap",
-    "description": "Bộ nguồn cao áp HP50, HP80, EXHP50, cáp nối cao áp và phụ kiện lắp đặt chính hãng.",
-    "image": "images/upload-1543322985086.jpg",
-    "parent": null,
-    "order": 6,
-    "isActive": true,
-    "showOnHome": true,
-    "homeSummary": "Bộ nguồn HP50, HP80, cáp cao áp",
-    "seo": {
-      "metaTitle": "Nguồn Cung Cấp Cao Áp & Phụ Kiện - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Bộ nguồn cao áp HP50, HP80, EXHP50, cáp nối cao áp và phụ kiện lắp đặt chính hãng.",
-      "ogImage": "images/upload-1543322985086.jpg"
-    }
-  },
-  {
-    "name": "Giải Pháp & Ứng Dụng Khử Tĩnh Điện",
-    "slug": "ung-dung-khu-tinh-dien",
-    "description": "",
-    "image": "images/upload-1545708007705.jpg",
-    "parent": null,
-    "order": 7,
-    "isActive": true,
-    "showOnHome": true,
-    "homeSummary": "In ấn, bao bì, nhựa, phòng sạch",
-    "seo": {
-      "metaTitle": "Ứng Dụng & Giải Pháp - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Trang chủ › Ứng Dụng & Giải Pháp",
-      "ogImage": "images/upload-1545708007705.jpg"
-    }
-  },
-  {
-    "name": "Thiết Bị Xử Lý Bề Mặt Corona & Plasma",
-    "slug": "thiet-bi-xu-ly-corona-plasma",
-    "description": "Hệ thống máy xử lý bề mặt Corona và Plasma Eltech chuyên dụng trong in ấn, bao bì, tráng màng, ép phun và gia công công nghiệp.",
-    "image": "images/may-corona-eltech-thuc-te.jpg",
-    "parent": null,
-    "order": 8,
-    "isActive": true,
-    "showOnHome": true,
-    "homeSummary": "Máy xử lý Corona & Plasma tăng sức căng bề mặt màng film, bao bì, nhựa kỹ thuật.",
-    "seo": {
-      "metaTitle": "Thiết Bị Xử Lý Bề Mặt Corona & Plasma - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Hệ thống máy xử lý bề mặt Corona và Plasma Eltech chuyên dụng trong in ấn, bao bì, tráng màng, ép phun và gia công công nghiệp."
-    }
-  },
-  {
-    "name": "Thiết Bị Eltech (Corona - Plasma - Khử Tĩnh Điện)",
-    "slug": "thiet-bi-eltech",
-    "description": "Các dòng sản phẩm chính hãng từ Eltech Engineers: Máy xử lý bề mặt Corona, Plasma và thanh khử tĩnh điện chống giật Model 305 kèm nguồn cao áp Model 335.",
-    "image": "images/bo-nguon-cao-ap-eltech-335-7kv-thuc-te.jpg",
-    "parent": null,
-    "order": 107,
-    "isActive": true,
-    "showOnHome": false,
-    "seo": {
-      "metaTitle": "Thiết Bị Eltech (Corona - Plasma - Khử Tĩnh Điện) - Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn - Thiết Bị Khử Tĩnh Điện",
-      "metaDescription": "Các dòng sản phẩm chính hãng từ Eltech Engineers: Máy xử lý bề mặt Corona, Plasma và thanh khử tĩnh điện chống giật Model 305 kèm nguồn cao áp Model 335."
+      "metaTitle": "Belts Ngành Đóng Gói Bao Bì - Shana Belting",
+      "metaDescription": "",
+      "ogImage": "images/upload-1541402458281.jpg"
     }
   }
 ]

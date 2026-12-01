@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 body {
-  color: #0a1c33;
+  color: #262626;
   background: #ffffff;
 }
 
@@ -48,7 +48,7 @@ html {
 }
 
 .hero-swiper .swiper-pagination-bullet { background: #fff; opacity: 0.6; width: 22px; height: 4px; border-radius: 2px; }
-.hero-swiper .swiper-pagination-bullet-active { opacity: 1; background: #38bdf8; }
+.hero-swiper .swiper-pagination-bullet-active { opacity: 1; background: #F5A66D; }
 
 /* ---- Nội dung CMS (HTML gốc dùng lưới 12 cột kiểu Flatsome) ---- */
 .cms .row{display:flex;flex-wrap:wrap;margin-left:-15px;margin-right:-15px}
@@ -60,11 +60,11 @@ html {
 .cms .is-divider{display:none}
 .cms i[class^='icon-']{display:none}
 .cms img{max-width:100%;height:auto}
-.cms a.button,.cms .button{display:inline-block;padding:0 22px;height:40px;line-height:36px;border-radius:9999px;border:2px solid #155bb8;font-weight:700;font-size:13px;text-transform:uppercase;text-decoration:none;margin:4px 6px 4px 0}
-.cms a.button.primary{background:#155bb8;color:#fff}
-.cms a.button.primary:hover{background:#0284c7;border-color:#0284c7}
-.cms a.button.white,.cms a.button.is-outline{background:transparent;color:#155bb8}
-.cms a.button.white:hover{background:#155bb8;color:#fff}
+.cms a.button,.cms .button{display:inline-block;padding:0 22px;height:40px;line-height:36px;border-radius:9999px;border:2px solid #E8742A;font-weight:700;font-size:13px;text-transform:uppercase;text-decoration:none;margin:4px 6px 4px 0}
+.cms a.button.primary{background:#E8742A;color:#fff}
+.cms a.button.primary:hover{background:#C95F1B;border-color:#C95F1B}
+.cms a.button.white,.cms a.button.is-outline{background:transparent;color:#E8742A}
+.cms a.button.white:hover{background:#E8742A;color:#fff}
 .cms .rn-kicker{font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
 .cms ul{list-style:none;padding-left:0}
 .cms h2,.cms h3,.cms h4{line-height:1.3}

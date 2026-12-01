@@ -25,7 +25,7 @@ export default function Accordion({ items, defaultOpen = 0 }: { items: Accordion
                 aria-expanded={isOpen}
                 aria-controls={`acc-panel-${it.id}`}
                 onClick={() => setOpen(isOpen ? null : i)}
-                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-[15px] font-bold text-[#0e2a47] hover:text-primary"
+                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-[15px] font-bold text-[#2B2B2B] hover:text-primary"
               >
                 {it.title}
                 <ChevronDown size={18} className={cn('shrink-0 transition-transform', isOpen && 'rotate-180')} />

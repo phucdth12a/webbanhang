@@ -26,7 +26,7 @@ export default function TopBar({ s }: { s: Settings }) {
   ].filter((x) => x.href);
 
   return (
-    <div className="bg-[#0d386d] text-[12.5px] text-white">
+    <div className="bg-[#3A3A3A] text-[12.5px] text-white">
       <Container className="flex min-h-[34px] max-w-[1400px] items-center justify-between gap-4 py-1.5">
         <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
           {s.address && (

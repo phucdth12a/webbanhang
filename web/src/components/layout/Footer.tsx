@@ -56,7 +56,7 @@ export default function Footer({ s, categories }: { s: Settings; categories: Cat
           </ul>
         </div>
       </Container>
-      <div className="border-t border-white/10 bg-[#0e2a47] py-4 text-center text-[13px] text-white/70">
+      <div className="border-t border-white/10 bg-[#2B2B2B] py-4 text-center text-[13px] text-white/70">
         <Container>{s.footer?.copyright}</Container>
       </div>
     </footer>

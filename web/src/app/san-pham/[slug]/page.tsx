@@ -56,7 +56,7 @@ export default async function ProductPage({ params }: Props) {
   const zalo = zaloLink(s.zalo || s.hotline);
   const t = s.texts ?? {};
   const ctaTitle = t.productCtaTitle || 'Tư Vấn Kỹ Thuật & Báo Giá Chính Hãng';
-  const ctaDesc = t.productCtaDescription || `${s.companyName ?? ''} chuyên phân phối thiết bị khử tĩnh điện — hỗ trợ khảo sát & tư vấn giải pháp 24/7.`;
+  const ctaDesc = t.productCtaDescription || `${s.companyName ?? ''} chuyên cung cấp dây đai công nghiệp chính hãng — tư vấn & hỗ trợ khách hàng 24/7.`;
   const ctaBullets = t.productCtaBullets?.length ? t.productCtaBullets : ['100% Sản phẩm chính hãng', 'Giao hàng toàn quốc', 'Bảo hành chính hãng chu đáo'];
 
   const descriptionTab = (
@@ -64,7 +64,7 @@ export default async function ProductPage({ params }: Props) {
       <RichContent html={p.description} />
       {!hasTableInDescription && !!p.specs?.length && (
         <>
-          <h3 className="mb-3 mt-8 text-lg font-extrabold uppercase text-[#0e2a47]">Thông số kỹ thuật</h3>
+          <h3 className="mb-3 mt-8 text-lg font-extrabold uppercase text-[#2B2B2B]">Thông số kỹ thuật</h3>
           <table className="w-full border-collapse text-[14.5px]">
             <tbody>
               {p.specs!.map((sp) => (
@@ -79,7 +79,7 @@ export default async function ProductPage({ params }: Props) {
       )}
       {!!p.applications?.length && (
         <>
-          <h3 className="mb-3 mt-8 text-lg font-extrabold uppercase text-[#0e2a47]">Ứng dụng</h3>
+          <h3 className="mb-3 mt-8 text-lg font-extrabold uppercase text-[#2B2B2B]">Ứng dụng</h3>
           <ul className="list-disc space-y-1 pl-6 text-slate-600">
             {p.applications!.map((a) => (
               <li key={a}>{a}</li>
@@ -87,8 +87,8 @@ export default async function ProductPage({ params }: Props) {
           </ul>
         </>
       )}
-      <div className="mt-10 rounded-xl border-l-4 border-primary bg-[#f0f7ff] p-6">
-        <h3 className="mb-2 text-[17px] font-extrabold uppercase text-[#0e2a47]">{ctaTitle}</h3>
+      <div className="mt-10 rounded-xl border-l-4 border-primary bg-[#FFF4EC] p-6">
+        <h3 className="mb-2 text-[17px] font-extrabold uppercase text-[#2B2B2B]">{ctaTitle}</h3>
         <ul className="space-y-1 text-[14.5px] text-slate-700">
           {s.hotline && (
             <li>
@@ -132,14 +132,14 @@ export default async function ProductPage({ params }: Props) {
           <ImageGallery images={p.images ?? []} name={p.name} />
 
           <div>
-            <h1 className="mb-3 text-[22px] font-extrabold uppercase leading-snug text-[#0e2a47] md:text-[26px]">{p.name}</h1>
+            <h1 className="mb-3 text-[22px] font-extrabold uppercase leading-snug text-[#2B2B2B] md:text-[26px]">{p.name}</h1>
             <span className="mb-4 block h-[3px] w-14 rounded bg-primary" />
             <p className="mb-4 text-[18px] font-bold text-primary">Giá: {p.priceText || 'Liên hệ'}</p>
             {p.brand && <p className="mb-3 text-sm text-slate-500">Thương hiệu: <b className="text-dark">{p.brand.name}</b>{p.brand.country ? ` (${p.brand.country})` : ''}</p>}
             {p.shortDescription && <RichContent html={p.shortDescription} className="mb-6 prose-p:text-[15px] prose-p:text-slate-600" />}
 
-            <div className="rounded-xl border border-[#cce3ff] bg-[#f0f7ff] p-5">
-              <h2 className="mb-1 flex items-center gap-2 text-[15px] font-extrabold text-[#0e2a47]">⚡ {ctaTitle}</h2>
+            <div className="rounded-xl border border-[#FBD9C0] bg-[#FFF4EC] p-5">
+              <h2 className="mb-1 flex items-center gap-2 text-[15px] font-extrabold text-[#2B2B2B]">⚡ {ctaTitle}</h2>
               <p className="mb-4 text-[13px] leading-relaxed text-slate-600">{ctaDesc}</p>
               <div className="mb-4 grid gap-2 sm:grid-cols-2">
                 {zalo && (
@@ -154,7 +154,7 @@ export default async function ProductPage({ params }: Props) {
                 )}
               </div>
               <QuoteModal productRef={p._id} productName={p.name} interestOptions={s.interestOptions} successMessage={t.leadSuccessMessage} />
-              <p className="mt-4 border-t border-dashed border-[#cce3ff] pt-3 text-[12.5px] leading-relaxed text-slate-600">
+              <p className="mt-4 border-t border-dashed border-[#FBD9C0] pt-3 text-[12.5px] leading-relaxed text-slate-600">
                 {ctaBullets.map((b, i) => (
                   <span key={b}>
                     {i > 0 && <>&nbsp;·&nbsp; </>}✓ {b.replace(/^✓\s*/, '')}

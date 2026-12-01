@@ -7,7 +7,7 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
   const { page } = parseListParams(searchParams);
   return {
     title: `Cửa hàng${page > 1 ? ` - Trang ${page}` : ''}`,
-    description: 'Danh mục thiết bị khử tĩnh điện công nghiệp chính hãng: thanh khử tĩnh điện, quạt ion, dao hơi, máy đo tĩnh điện, hệ thống nạp điện.',
+    description: 'Danh mục dây curoa, dây đai răng, V belt, băng tải và pulleys chính hãng.',
     alternates: { canonical: page > 1 ? `/cua-hang/?page=${page}` : '/cua-hang/' },
   };
 }

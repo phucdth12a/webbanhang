@@ -44,7 +44,7 @@ function ApplicationItems() {
           <SortableRows ids={fields.map((f) => f.key)} move={move} renderRow={(i) => {
             const f = fields[i];
             return (
-              <div style={{ border: '1px solid #e5edf5', borderRadius: 8, padding: 10, marginBottom: 8 }}>
+              <div style={{ border: '1px solid #ECE8E4', borderRadius: 8, padding: 10, marginBottom: 8 }}>
                 <Form.Item name={[f.name, 'title']} noStyle><Input placeholder="Tiêu đề thẻ" style={{ marginBottom: 6 }} /></Form.Item>
                 <Form.Item name={[f.name, 'summary']} noStyle><Input.TextArea rows={2} placeholder="Mô tả ngắn" /></Form.Item>
                 <Button type="link" danger size="small" icon={<DeleteOutlined />} onClick={() => remove(f.name)}>Xoá thẻ</Button>

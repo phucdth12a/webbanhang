@@ -30,10 +30,10 @@ export default function Login() {
   };
 
   return (
-    <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', background: 'linear-gradient(135deg,#0a1c33,#155BB8)', padding: 16 }}>
+    <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', background: 'linear-gradient(135deg,#262626,#E8742A)', padding: 16 }}>
       <Card style={{ width: 400, maxWidth: '100%' }}>
-        <Typography.Title level={3} style={{ textAlign: 'center', color: '#155BB8', marginTop: 0 }}>
-          Quản trị Khử Tĩnh Điện
+        <Typography.Title level={3} style={{ textAlign: 'center', color: '#E8742A', marginTop: 0 }}>
+          Quản trị Shana Belting
         </Typography.Title>
         <Typography.Paragraph type="secondary" style={{ textAlign: 'center' }}>
           Đăng nhập để tiếp tục

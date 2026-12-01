@@ -47,8 +47,8 @@ export default function RichEditor({ value, onChange, minHeight = 260 }: Props) 
   };
 
   return (
-    <div style={{ border: '1px solid #d0d9e5', borderRadius: 8, overflow: 'hidden' }}>
-      <Space size={2} wrap style={{ padding: '6px 8px', background: '#f7f9fc', borderBottom: '1px solid #d0d9e5', width: '100%' }}>
+    <div style={{ border: '1px solid #DDD6CF', borderRadius: 8, overflow: 'hidden' }}>
+      <Space size={2} wrap style={{ padding: '6px 8px', background: '#f7f9fc', borderBottom: '1px solid #DDD6CF', width: '100%' }}>
         {btn('Hoàn tác', <UndoOutlined />, () => editor.chain().focus().undo().run())}
         {btn('Làm lại', <RedoOutlined />, () => editor.chain().focus().redo().run())}
         <Divider orientation="vertical" />

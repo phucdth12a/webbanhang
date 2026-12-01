@@ -17,7 +17,7 @@ export const generateMetadata = () => pageMetadata('ung-dung-giai-phap', 'Ứng 
 function AppBlock({ a, index }: { a: Application; index: number }) {
   const reverse = index % 2 === 1;
   return (
-    <article id={a.slug} className="scroll-mt-28 rounded-2xl border border-[#e5edf5] bg-white p-5 md:p-8">
+    <article id={a.slug} className="scroll-mt-28 rounded-2xl border border-[#ECE8E4] bg-white p-5 md:p-8">
       <div className={`grid items-center gap-6 md:gap-10 ${a.image ? 'md:grid-cols-2' : ''}`}>
         {a.image && (
           <div className={`relative aspect-[4/3] overflow-hidden rounded-xl ${reverse ? 'md:order-2' : ''}`}>
@@ -25,10 +25,10 @@ function AppBlock({ a, index }: { a: Application; index: number }) {
           </div>
         )}
         <div>
-          {a.badge && <span className="mb-3 inline-block rounded-full bg-[#e0f2fe] px-3 py-1 text-[12px] font-bold uppercase text-accent">{a.badge}</span>}
-          <h3 className="mb-3 text-[22px] font-extrabold leading-snug text-[#0e2a47]">{a.title}</h3>
+          {a.badge && <span className="mb-3 inline-block rounded-full bg-[#FDEBDD] px-3 py-1 text-[12px] font-bold uppercase text-accent">{a.badge}</span>}
+          <h3 className="mb-3 text-[22px] font-extrabold leading-snug text-[#2B2B2B]">{a.title}</h3>
           <p className="mb-4 text-[14.5px] leading-relaxed text-slate-600">{a.summary}</p>
-          <RichContent html={a.content} plain className="mb-4 rounded border-l-[3px] border-primary bg-[#f8fbff] px-4 py-3 text-[13.5px] text-[#1e3a8a] [&_p]:m-0" />
+          <RichContent html={a.content} plain className="mb-4 rounded border-l-[3px] border-primary bg-[#FFFAF6] px-4 py-3 text-[13.5px] text-[#A84E15] [&_p]:m-0" />
           {a.relatedProducts?.[0] && (
             <Link href={`/san-pham/${a.relatedProducts[0].slug}/`} className={buttonClass('primary', 'sm')}>
               Xem chi tiết ứng dụng

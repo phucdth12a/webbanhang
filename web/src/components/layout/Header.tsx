@@ -23,8 +23,8 @@ function DesktopItem({ item, path }: { item: MenuItem; path: string }) {
       <Link
         href={item.url || '#'}
         className={cn(
-          'flex items-center gap-1 border-b-2 px-3 py-[22px] text-[14px] font-semibold uppercase tracking-wide text-primary transition-colors hover:bg-[#f0f7ff]',
-          isActive(item.url, path) ? 'border-primary bg-[#f0f7ff]' : 'border-transparent',
+          'flex items-center gap-1 border-b-2 px-3 py-[22px] text-[14px] font-semibold uppercase tracking-wide text-primary transition-colors hover:bg-[#FFF4EC]',
+          isActive(item.url, path) ? 'border-primary bg-[#FFF4EC]' : 'border-transparent',
         )}
       >
         {item.label}
@@ -129,7 +129,7 @@ export default function Header({ settings, menu }: { settings: Settings; menu: M
           {cta && (
             <Link
               href={cta.url || '/bao-gia/'}
-              className="hidden rounded-full bg-[#1262bb] px-6 py-2.5 text-[13px] font-bold uppercase text-white shadow-md transition-colors hover:bg-accent sm:inline-block"
+              className="hidden rounded-full bg-[#E8742A] px-6 py-2.5 text-[13px] font-bold uppercase text-white shadow-md transition-colors hover:bg-accent sm:inline-block"
             >
               {cta.label}
             </Link>

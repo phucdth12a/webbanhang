@@ -126,7 +126,7 @@ function Applications({ s }: { s: HomeSection }) {
         <SectionTitle kicker={s.data.kicker} title={s.title ?? ''} subtitle={s.subtitle} dark />
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {items.map((it) => (
-            <Link key={it.title} href="/ung-dung-giai-phap/" className="block rounded-[10px] border border-[#1e4d7e] bg-primary-dark p-7 transition-colors hover:border-accent-light">
+            <Link key={it.title} href="/ung-dung-giai-phap/" className="block rounded-[10px] border border-[#C9631F] bg-primary-dark p-7 transition-colors hover:border-accent-light">
               <h3 className="mb-3 text-[20px] font-bold text-accent-light">{it.title}</h3>
               <p className="leading-[1.7] text-border">{it.summary}</p>
             </Link>

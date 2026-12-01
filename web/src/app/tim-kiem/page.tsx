@@ -25,7 +25,7 @@ export default async function SearchPage({ searchParams }: Props) {
         </Container>
       </div>
       <Container className="py-8 md:py-12">
-        <h1 className="mb-5 text-[26px] font-extrabold uppercase text-[#0e2a47]">{q ? `Kết quả tìm kiếm: “${q}”` : 'Tìm kiếm sản phẩm'}</h1>
+        <h1 className="mb-5 text-[26px] font-extrabold uppercase text-[#2B2B2B]">{q ? `Kết quả tìm kiếm: “${q}”` : 'Tìm kiếm sản phẩm'}</h1>
         <SearchBox className="mb-8 max-w-xl" />
         {q && <p className="mb-5 text-sm text-slate-600">{meta?.total ? `Tìm thấy ${meta.total} sản phẩm` : 'Không tìm thấy sản phẩm phù hợp. Hãy thử từ khoá khác (không cần gõ dấu).'}</p>}
         {products.length > 0 && (

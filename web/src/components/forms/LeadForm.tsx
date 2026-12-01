@@ -158,7 +158,7 @@ export default function LeadForm({ type, interestOptions = [], productRef, produ
       )}
 
       <div>
-        <label htmlFor={`${type}-message`} className="mb-1 block text-[13.5px] font-semibold">Mô tả vấn đề tĩnh điện / Yêu cầu kỹ thuật</label>
+        <label htmlFor={`${type}-message`} className="mb-1 block text-[13.5px] font-semibold">Quy cách / Yêu cầu kỹ thuật</label>
         <textarea id={`${type}-message`} rows={4} className={field} {...register('message')} />
       </div>
 

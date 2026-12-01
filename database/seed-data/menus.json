@@ -26,173 +26,296 @@
         "order": 2,
         "children": [
           {
-            "label": "Thanh Khử Tĩnh Điện",
-            "url": "/danh-muc-san-pham/thanh-khu-tinh-dien/",
+            "label": "Timing Belts",
+            "url": "/danh-muc-san-pham/timing-belts/",
             "type": "link",
             "isButton": false,
             "order": 0,
-            "children": []
-          },
-          {
-            "label": "Hãng Eltech (Corona – Plasma – Chống Giật)",
-            "url": "/danh-muc-san-pham/thiet-bi-xu-ly-corona-plasma/",
-            "type": "link",
-            "isButton": false,
-            "order": 1,
             "children": [
               {
-                "label": "Máy Xử Lý Bề Mặt Corona Eltech",
-                "url": "/san-pham/may-xu-ly-be-mat-corona-eltech/",
+                "label": "Dây Đai Răng 1 Mặt",
+                "url": "/danh-muc-san-pham/day-dai-rang-1-mat/",
                 "type": "link",
                 "isButton": false,
                 "order": 0,
                 "children": []
               },
               {
-                "label": "Máy Xử Lý Bề Mặt Plasma Eltech",
-                "url": "/san-pham/may-xu-ly-be-mat-plasma-eltech/",
+                "label": "Dây Đai Răng 2 Mặt",
+                "url": "/danh-muc-san-pham/day-dai-rang-2-mat/",
                 "type": "link",
                 "isButton": false,
                 "order": 1,
                 "children": []
               },
               {
-                "label": "Thanh Khử Chống Giật Eltech 305 & Nguồn 335",
-                "url": "/san-pham/bo-thanh-khu-tinh-dien-chong-giat-eltech-305-nguon-335/",
+                "label": "Dây Dai PU/ Rubber",
+                "url": "/danh-muc-san-pham/day-dai-pu-rubber/",
                 "type": "link",
                 "isButton": false,
                 "order": 2,
                 "children": []
               },
               {
-                "label": "Xem Tất Cả Thiết Bị Eltech",
-                "url": "/danh-muc-san-pham/thiet-bi-eltech/",
+                "label": "Dây Đai Open End - Rubber/PU",
+                "url": "/danh-muc-san-pham/day-dai-open-end-rubberpu/",
                 "type": "link",
                 "isButton": false,
                 "order": 3,
+                "children": []
+              },
+              {
+                "label": "Dây Đai POLY Flex",
+                "url": "/danh-muc-san-pham/day-dai-poly-flex/",
+                "type": "link",
+                "isButton": false,
+                "order": 4,
+                "children": []
+              },
+              {
+                "label": "Dây Đai Variable",
+                "url": "/danh-muc-san-pham/day-dai-variable/",
+                "type": "link",
+                "isButton": false,
+                "order": 5,
+                "children": []
+              },
+              {
+                "label": "Dây Đai GT Polychain",
+                "url": "/danh-muc-san-pham/day-dai-gt-polychain/",
+                "type": "link",
+                "isButton": false,
+                "order": 6,
+                "children": []
+              },
+              {
+                "label": "Dây Đai Răng 3m/5m/8m/14m",
+                "url": "/danh-muc-san-pham/day-dai-rang-3m5m8m14m/",
+                "type": "link",
+                "isButton": false,
+                "order": 7,
                 "children": []
               }
             ]
           },
           {
-            "label": "Quạt & Khí Nén Khử Tĩnh Điện",
-            "url": "/danh-muc-san-pham/quat-khi-nen-khu-tinh-dien/",
-            "type": "link",
-            "isButton": false,
-            "order": 2,
-            "children": []
-          },
-          {
-            "label": "Thiết Bị Khử Tĩnh Điện Chống Cháy Nổ (ATEX)",
-            "url": "/danh-muc-san-pham/thiet-bi-khu-tinh-dien-chay-no/",
-            "type": "link",
-            "isButton": false,
-            "order": 3,
-            "children": []
-          },
-          {
-            "label": "Sản Phẩm Tự Ion Hóa",
-            "url": "/danh-muc-san-pham/san-pham-tu-ion-hoa/",
-            "type": "link",
-            "isButton": false,
-            "order": 4,
-            "children": []
-          },
-          {
-            "label": "Thiết Bị Đo & Kiểm Tra Tĩnh Điện",
-            "url": "/danh-muc-san-pham/thiet-bi-do-tinh-dien/",
-            "type": "link",
-            "isButton": false,
-            "order": 5,
-            "children": []
-          },
-          {
-            "label": "Hệ Thống Nạp Điện Tạm Thời",
-            "url": "/danh-muc-san-pham/he-thong-nap-dien-tam-thoi/",
-            "type": "link",
-            "isButton": false,
-            "order": 6,
-            "children": []
-          },
-          {
-            "label": "Nguồn Cung Cấp Cao Áp & Phụ Kiện",
-            "url": "/danh-muc-san-pham/nguon-cung-cap-cao-ap/",
-            "type": "link",
-            "isButton": false,
-            "order": 7,
-            "children": []
-          }
-        ]
-      },
-      {
-        "label": "Ứng Dụng & Giải Pháp",
-        "url": "/ung-dung-giai-phap/",
-        "type": "link",
-        "isButton": false,
-        "order": 3,
-        "children": [
-          {
-            "label": "Tất Cả Ứng Dụng & Giải Pháp",
-            "url": "/ung-dung-giai-phap/",
-            "type": "link",
-            "isButton": false,
-            "order": 0,
-            "children": []
-          },
-          {
-            "label": "Thu Cuộn & Xả Cuộn Màng",
-            "url": "/san-pham/ung-dung-khu-tinh-dien-trong-thu-cuon-sa-cuon/",
+            "label": "V Belts",
+            "url": "/danh-muc-san-pham/v-belts/",
             "type": "link",
             "isButton": false,
             "order": 1,
-            "children": []
+            "children": [
+              {
+                "label": "V Belt Tốc Độ Biến Đổi",
+                "url": "/danh-muc-san-pham/v-belt-toc-do-bien-doi/",
+                "type": "link",
+                "isButton": false,
+                "order": 0,
+                "children": []
+              },
+              {
+                "label": "V Belt Cổ Điển",
+                "url": "/danh-muc-san-pham/v-belt-co-dien/",
+                "type": "link",
+                "isButton": false,
+                "order": 1,
+                "children": []
+              },
+              {
+                "label": "V Belt Lục Giác",
+                "url": "/danh-muc-san-pham/v-belt-luc-giac/",
+                "type": "link",
+                "isButton": false,
+                "order": 2,
+                "children": []
+              },
+              {
+                "label": "Dây Đai V Nhiều Dãi",
+                "url": "/danh-muc-san-pham/day-dai-v-nhieu-dai/",
+                "type": "link",
+                "isButton": false,
+                "order": 3,
+                "children": []
+              },
+              {
+                "label": "V Belt Hẹp",
+                "url": "/danh-muc-san-pham/v-belt-hep/",
+                "type": "link",
+                "isButton": false,
+                "order": 4,
+                "children": []
+              }
+            ]
           },
           {
-            "label": "In Ống Đồng & Bao Bì Màng",
-            "url": "/san-pham/ung-dung-khu-tinh-dien-trong-khu-vuc-nguy-hiem/",
+            "label": "Special Coated Belts",
+            "url": "/danh-muc-san-pham/special-coated-belts/",
             "type": "link",
             "isButton": false,
             "order": 2,
-            "children": []
+            "children": [
+              {
+                "label": "Dây Đai Đặc Biệt Dây Chuyền Đóng Gói",
+                "url": "/danh-muc-san-pham/day-dai-dac-biet-day-chuyen-dong-goi/",
+                "type": "link",
+                "isButton": false,
+                "order": 0,
+                "children": []
+              },
+              {
+                "label": "Dây Đai Ngành Công Nghiệp Thủy Tinh Và Thực Phẩm",
+                "url": "/danh-muc-san-pham/day-dai-nganh-cong-nghiep-thuy-tinh-va-thuc-pham/",
+                "type": "link",
+                "isButton": false,
+                "order": 1,
+                "children": []
+              },
+              {
+                "label": "Dây Đai Đặc Biệt",
+                "url": "/danh-muc-san-pham/day-dai-dac-biet/",
+                "type": "link",
+                "isButton": false,
+                "order": 2,
+                "children": []
+              }
+            ]
           },
           {
-            "label": "Đóng Gói & Dán Nhãn (IML)",
-            "url": "/san-pham/ung-dung-trong-bao-goi-in-nhan/",
+            "label": "Pulleys",
+            "url": "/danh-muc-san-pham/pulleys/",
             "type": "link",
             "isButton": false,
             "order": 3,
-            "children": []
+            "children": [
+              {
+                "label": "Pulleys Đặc Biệt",
+                "url": "/danh-muc-san-pham/pulleys-dac-biet/",
+                "type": "link",
+                "isButton": false,
+                "order": 0,
+                "children": []
+              },
+              {
+                "label": "Pulleys Nhỏ Tiêu Chuẩn T2.5",
+                "url": "/danh-muc-san-pham/pulleys-nho-tieu-chuan-t25/",
+                "type": "link",
+                "isButton": false,
+                "order": 1,
+                "children": []
+              },
+              {
+                "label": "Pulleys Nhôm T5 - At5 - T10 - At10",
+                "url": "/danh-muc-san-pham/pulleys-nhom-t5-at5-t10-at10/",
+                "type": "link",
+                "isButton": false,
+                "order": 2,
+                "children": []
+              },
+              {
+                "label": "Pulleys Nhôm MXL - XL - L",
+                "url": "/danh-muc-san-pham/pulleys-nhom-mxl-xl-l/",
+                "type": "link",
+                "isButton": false,
+                "order": 3,
+                "children": []
+              },
+              {
+                "label": "Pulleys H/Htd/Std 3m - 5m - 8m",
+                "url": "/danh-muc-san-pham/pulleys-hhtdstd-3m-5m-8m/",
+                "type": "link",
+                "isButton": false,
+                "order": 4,
+                "children": []
+              }
+            ]
           },
           {
-            "label": "Buồng Thổi Khí Air Shower",
-            "url": "/san-pham/tang-cuong-hieu-qua-cho-buong-air-shower/",
+            "label": "Conveyor Belts",
+            "url": "/danh-muc-san-pham/conveyor-belts/",
             "type": "link",
             "isButton": false,
             "order": 4,
-            "children": []
+            "children": [
+              {
+                "label": "Băng Tải Dây Đai Thép Chống Rách",
+                "url": "/danh-muc-san-pham/bang-tai-day-dai-thep-chong-rach/",
+                "type": "link",
+                "isButton": false,
+                "order": 0,
+                "children": []
+              },
+              {
+                "label": "Băng Tải Dây Thép",
+                "url": "/danh-muc-san-pham/bang-tai-day-thep/",
+                "type": "link",
+                "isButton": false,
+                "order": 1,
+                "children": []
+              },
+              {
+                "label": "Băng Tải Chịu Lạnh",
+                "url": "/danh-muc-san-pham/bang-tai-chiu-lanh/",
+                "type": "link",
+                "isButton": false,
+                "order": 2,
+                "children": []
+              },
+              {
+                "label": "Băng Tải Chịu Nhiệt Cao",
+                "url": "/danh-muc-san-pham/bang-tai-chiu-nhiet-cao/",
+                "type": "link",
+                "isButton": false,
+                "order": 3,
+                "children": []
+              },
+              {
+                "label": "Băng Tải Vải CFW",
+                "url": "/danh-muc-san-pham/bang-tai-vai-cfw/",
+                "type": "link",
+                "isButton": false,
+                "order": 4,
+                "children": []
+              },
+              {
+                "label": "Băng Tải Chịu Dầu",
+                "url": "/danh-muc-san-pham/bang-tai-chiu-dau/",
+                "type": "link",
+                "isButton": false,
+                "order": 5,
+                "children": []
+              },
+              {
+                "label": "Băng Tải Cảm Biến",
+                "url": "/danh-muc-san-pham/bang-tai-cam-bien/",
+                "type": "link",
+                "isButton": false,
+                "order": 6,
+                "children": []
+              },
+              {
+                "label": "Băng Tải Chịu Hóa Chất",
+                "url": "/danh-muc-san-pham/bang-tai-chiu-hoa-chat/",
+                "type": "link",
+                "isButton": false,
+                "order": 7,
+                "children": []
+              },
+              {
+                "label": "Băng Tải Ống",
+                "url": "/danh-muc-san-pham/bang-tai-ong/",
+                "type": "link",
+                "isButton": false,
+                "order": 8,
+                "children": []
+              }
+            ]
           },
           {
-            "label": "Chuẩn Chống Cháy Nổ (ATEX)",
-            "url": "/danh-muc-san-pham/thiet-bi-khu-tinh-dien-chay-no/",
+            "label": "Belts Ngành Đóng Gói Bao Bì",
+            "url": "/danh-muc-san-pham/belts-nganh-dong-goi-bao-bi/",
             "type": "link",
             "isButton": false,
             "order": 5,
-            "children": []
-          },
-          {
-            "label": "Ép Nhựa & Khuôn Mẫu",
-            "url": "/ung-dung-giai-phap/#ep-nhua",
-            "type": "link",
-            "isButton": false,
-            "order": 6,
-            "children": []
-          },
-          {
-            "label": "Ngành Dệt May & Kéo Sợi",
-            "url": "/ung-dung-giai-phap/#det-may",
-            "type": "link",
-            "isButton": false,
-            "order": 7,
             "children": []
           }
         ]
@@ -202,7 +325,7 @@
         "url": "/lien-he/",
         "type": "link",
         "isButton": false,
-        "order": 4,
+        "order": 3,
         "children": []
       },
       {
@@ -210,7 +333,7 @@
         "url": "/bao-gia/",
         "type": "link",
         "isButton": true,
-        "order": 5,
+        "order": 4,
         "children": []
       }
     ]
@@ -219,59 +342,51 @@
     "location": "footer",
     "items": [
       {
-        "label": "Thanh khử tĩnh điện",
-        "url": "/cua-hang/",
+        "label": "Timing Belts",
+        "url": "/danh-muc-san-pham/timing-belts/",
         "type": "link",
         "isButton": false,
         "order": 0,
         "children": []
       },
       {
-        "label": "Quạt khử tĩnh điện",
-        "url": "/cua-hang/",
+        "label": "V Belts",
+        "url": "/danh-muc-san-pham/v-belts/",
         "type": "link",
         "isButton": false,
         "order": 1,
         "children": []
       },
       {
-        "label": "Dao hơi & Súng khí ion",
-        "url": "/cua-hang/",
+        "label": "Special Coated Belts",
+        "url": "/danh-muc-san-pham/special-coated-belts/",
         "type": "link",
         "isButton": false,
         "order": 2,
         "children": []
       },
       {
-        "label": "Máy đo tĩnh điện & Điện trở",
-        "url": "/cua-hang/",
+        "label": "Pulleys",
+        "url": "/danh-muc-san-pham/pulleys/",
         "type": "link",
         "isButton": false,
         "order": 3,
         "children": []
       },
       {
-        "label": "Chổi & Dây tự ion hóa",
-        "url": "/cua-hang/",
+        "label": "Conveyor Belts",
+        "url": "/danh-muc-san-pham/conveyor-belts/",
         "type": "link",
         "isButton": false,
         "order": 4,
         "children": []
       },
       {
-        "label": "Hệ thống nạp điện tạm thời",
-        "url": "/cua-hang/",
+        "label": "Belts Ngành Đóng Gói Bao Bì",
+        "url": "/danh-muc-san-pham/belts-nganh-dong-goi-bao-bi/",
         "type": "link",
         "isButton": false,
         "order": 5,
-        "children": []
-      },
-      {
-        "label": "Nguồn cung cấp cao áp",
-        "url": "/cua-hang/",
-        "type": "link",
-        "isButton": false,
-        "order": 6,
         "children": []
       }
     ]

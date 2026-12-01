@@ -15,7 +15,7 @@ const queryClient = new QueryClient({ defaultOptions: { queries: { refetchOnWind
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <ConfigProvider locale={viVN} theme={{ token: { colorPrimary: '#155BB8', borderRadius: 8 } }}>
+    <ConfigProvider locale={viVN} theme={{ token: { colorPrimary: '#E8742A', borderRadius: 8 } }}>
       <AntApp>
         <QueryClientProvider client={queryClient}>
           <AuthProvider>

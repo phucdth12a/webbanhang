@@ -7,11 +7,11 @@ const config: Config = {
     container: { center: true, padding: '1rem', screens: { '2xl': '1200px' } },
     extend: {
       colors: {
-        primary: { DEFAULT: '#155BB8', dark: '#133960', mid: '#1e4d7e', deep: '#2b4a9c' },
-        accent: { DEFAULT: '#0284c7', light: '#38bdf8' },
-        dark: '#0a1c33',
-        border: '#d0d9e5',
-        soft: '#eef1f7',
+        primary: { DEFAULT: '#E8742A', dark: '#B4571B', mid: '#C9631F', deep: '#A84E15' },
+        accent: { DEFAULT: '#C95F1B', light: '#F5A66D' },
+        dark: '#262626',
+        border: '#DDD6CF',
+        soft: '#F4F1EE',
       },
       fontFamily: {
         sans: ['var(--font-be-vietnam)', 'Roboto', 'system-ui', 'sans-serif'],

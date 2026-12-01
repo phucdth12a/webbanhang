@@ -1,32 +1,29 @@
 {
-  "siteName": "Thiết Bị Khử Tĩnh Điện Phú Nguyễn",
-  "companyName": "CÔNG TY TNHH THƯƠNG MẠI CÔNG NGHIỆP PHÚ NGUYỄN",
-  "logo": "images/logo.phunguyen.jpg",
-  "favicon": "images/favicon-phunguyen-512.png",
-  "tagline": "Phân phối thiết bị khử tĩnh điện chính hãng",
-  "address": "94/8 đường Lê Quang Hòa, KP7, phường Thới An, Tp. Hồ Chí Minh",
-  "hotline": "0902 602 202",
-  "zalo": "0902602202",
+  "siteName": "Shana Belting",
+  "companyName": "CÔNG TY TNHH DÂY ĐAI SHANA",
+  "logo": "images/logo.shana.jpg",
+  "favicon": "images/favicon-shana.png",
+  "tagline": "Chuyên cung cấp dây curoa & dây đai công nghiệp",
+  "address": "",
+  "hotline": "0938 761 112",
+  "zalo": "0938761112",
   "emails": [
-    "phunguyenco.ltd@gmail.com",
-    "nina@phunguyenvn.com"
+    "shanabelts@gmail.com"
   ],
-  "website": "khutinhdien.natafu.vn",
+  "website": "shanabelts.com",
   "salesContact": "Ms Ni Na",
-  "workingHours": "Thứ 2 - Thứ 7: 8h00 - 17h30 (Tư vấn kỹ thuật 24/7)",
-  "topBarText": "94/8 đường Lê Quang Hòa, KP7, P. Thới An, TP. HCM Hotline/Zalo: 0902 602 202 phunguyenco.ltd@gmail.com Phân phối thiết bị khử tĩnh điện chính hãng",
+  "workingHours": "Thứ 2 - Thứ 7: 8h00 - 17h30",
+  "topBarText": "Hotline/Zalo: 0938 761 112 · shanabelts@gmail.com · Chuyên cung cấp dây curoa chính hãng",
   "socials": {},
   "footer": {
-    "description": "Đơn vị chuyên nhập khẩu và phân phối thiết bị, giải pháp khử tĩnh điện công nghiệp uy tín hàng đầu tại Việt Nam. Cung cấp thanh khử tĩnh điện tầm xa/tầm ngắn, quạt thổi ion, dao hơi, súng khử tĩnh điện, thiết bị đo tĩnh điện và hệ thống nạp điện tạm thời.",
+    "description": "Công Ty TNHH Dây Đai SHANA chuyên cung cấp dây đai với nhiều chủng loại. Chúng tôi cam kết những sản phẩm chính hãng.",
     "commitments": [
-      "✓ 100% Sản phẩm chính hãng",
-      "✓ Tư vấn giải pháp chuẩn xác",
-      "✓ Giao hàng nhanh toàn quốc",
-      "✓ Hàng có sẵn, nguồn gốc rõ ràng",
-      "✓ Bảo hành chu đáo, dài hạn",
-      "✓ Đội ngũ kỹ thuật hỗ trợ tận tình"
+      "✓ Free Shipping: Ship toàn quốc, free ship ở Hồ Chí Minh",
+      "✓ Giá cả: Cam kết chất lượng đi kèm với giá thành rẻ",
+      "✓ Khâu vẩn chuyển: Đảm bảo hàng hoá khi chuyển tới khách hàng đúng thời gian",
+      "✓ Hỗ trợ khách hàng: Luôn hỗ trở khách hàng 24/7. Tổng đài luôn mở."
     ],
-    "copyright": "Copyright 2026 © Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn · Hotline: 0902 602 202"
+    "copyright": "Copyright 2026 © CÔNG TY TNHH DÂY ĐAI SHANA · Hotline: 0938 761 112"
   },
   "floatingButtons": {
     "zalo": true,
@@ -34,20 +31,31 @@
     "messenger": false
   },
   "interestOptions": [
-    "Thanh khử tĩnh điện (NEO, 3024, 1250...)",
-    "Quạt khử tĩnh điện & Khí nén",
-    "Súng thổi ion & Dao hơi",
-    "Thiết bị khử tĩnh điện phòng nổ ATEX/EX",
-    "Thiết bị đo tĩnh điện & Điện trở bề mặt",
-    "Sản phẩm tự ion hóa (Dây đồng, chổi than)",
-    "Hệ thống nạp điện tạm thời (7333, 7360)",
-    "Nguồn cung cấp cao áp HP50/HP80",
-    "Khảo sát & Tư vấn giải pháp tổng thể",
+    "Timing Belts",
+    "V Belts",
+    "Special Coated Belts",
+    "Pulleys",
+    "Conveyor Belts",
+    "Belts Ngành Đóng Gói Bao Bì",
     "Khác"
   ],
+  "texts": {
+    "productCtaTitle": "Liên hệ để nhận báo giá",
+    "productCtaDescription": "CÔNG TY TNHH DÂY ĐAI SHANA cung cấp dây đai chính hãng, tư vấn chọn đúng quy cách và giao hàng toàn quốc.",
+    "productCtaBullets": [
+      "Hàng chính hãng, nguồn gốc rõ ràng",
+      "Ship toàn quốc, miễn phí ship tại TP.HCM",
+      "Hỗ trợ khách hàng 24/7"
+    ],
+    "contactFormTitle": "Gửi yêu cầu tư vấn",
+    "contactFormIntro": "Quý khách vui lòng để lại thông tin và quy cách dây đai cần mua, chúng tôi sẽ phản hồi trong thời gian sớm nhất.",
+    "quoteFormTitle": "Yêu cầu báo giá",
+    "quoteFormIntro": "Cho chúng tôi biết loại dây đai, quy cách (bước răng, chiều rộng, chiều dài) và số lượng để nhận báo giá chi tiết.",
+    "leadSuccessMessage": "Cảm ơn quý khách! Shana Belting sẽ liên hệ lại trong thời gian sớm nhất."
+  },
   "defaultSeo": {
-    "metaTitle": "Thiết Bị Khử Tĩnh Điện Phú Nguyễn | Giải Pháp Khử Tĩnh Điện Chính Hãng",
-    "metaDescription": "Công Ty TNHH Thương Mại Công Nghiệp Phú Nguyễn chuyên cung cấp thiết bị và giải pháp khử tĩnh điện công nghiệp chính hãng: thanh khử tĩnh điện tầm xa, quạt ion, dao hơi, máy đo tĩnh điện và hệ thống nạp điện. Hotline: 0902 602 202."
+    "metaTitle": "Shana Belting | Chuyên Cung Cấp Dây Curoa, Dây Đai Công Nghiệp",
+    "metaDescription": "CÔNG TY TNHH DÂY ĐAI SHANA chuyên cung cấp dây curoa, dây đai răng, V belt, băng tải và pulleys chính hãng. Hotline: 0938 761 112."
   },
   "scripts": {
     "head": "",

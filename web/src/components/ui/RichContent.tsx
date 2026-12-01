@@ -17,7 +17,7 @@ export default function RichContent({ html, className, plain }: { html?: string;
   return (
     <div
       className={cn(
-        'prose prose-slate max-w-none prose-headings:font-extrabold prose-headings:text-[#0e2a47] prose-a:text-primary prose-img:rounded-lg',
+        'prose prose-slate max-w-none prose-headings:font-extrabold prose-headings:text-[#2B2B2B] prose-a:text-primary prose-img:rounded-lg',
         'prose-table:w-full prose-th:bg-soft prose-th:p-2.5 prose-td:p-2.5 prose-th:border prose-td:border prose-th:border-border prose-td:border-border',
         className,
       )}

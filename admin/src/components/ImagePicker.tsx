@@ -6,7 +6,7 @@ import { Button, Input } from 'antd';
 import { useState } from 'react';
 import MediaLibrary from './MediaLibrary';
 
-const box = { width: 104, height: 104, borderRadius: 8, border: '1px dashed #d0d9e5', display: 'grid', placeItems: 'center', background: '#fafcff', overflow: 'hidden', position: 'relative' as const };
+const box = { width: 104, height: 104, borderRadius: 8, border: '1px dashed #DDD6CF', display: 'grid', placeItems: 'center', background: '#fafcff', overflow: 'hidden', position: 'relative' as const };
 
 /** Chọn 1 ảnh (value: string URL). Dùng được trực tiếp trong Form.Item. */
 export default function ImagePicker({ value, onChange }: { value?: string; onChange?: (v?: string) => void }) {
@@ -72,7 +72,7 @@ export function ImageListPicker({ value = [], onChange }: { value?: ImageValue[]
               <Thumb key={ids[i]} id={ids[i]} img={img} onRemove={() => onChange?.(value.filter((_, j) => j !== i))} onAlt={(alt) => onChange?.(value.map((v, j) => (j === i ? { ...v, alt } : v)))} />
             ))}
             <button type="button" onClick={() => setOpen(true)} style={{ ...box, cursor: 'pointer', alignSelf: 'flex-start' }} aria-label="Thêm ảnh">
-              <PlusOutlined style={{ fontSize: 22, color: '#155BB8' }} />
+              <PlusOutlined style={{ fontSize: 22, color: '#E8742A' }} />
             </button>
           </div>
         </SortableContext>

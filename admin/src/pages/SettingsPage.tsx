@@ -132,7 +132,7 @@ export default function SettingsPage() {
               </>
             )),
             tab('interest', 'Thiết bị quan tâm (form)', (
-              <Form.Item label="Danh sách lựa chọn trong form Liên hệ / Báo giá" extra="Kéo thả để sắp xếp"><StringList name={['interestOptions']} placeholder="VD: Thanh khử tĩnh điện" addLabel="Thêm lựa chọn" /></Form.Item>
+              <Form.Item label="Danh sách lựa chọn trong form Liên hệ / Báo giá" extra="Kéo thả để sắp xếp"><StringList name={['interestOptions']} placeholder="VD: Dây đai răng" addLabel="Thêm lựa chọn" /></Form.Item>
             )),
             tab('texts', 'Nội dung khác', (
               <>

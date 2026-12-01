@@ -27,6 +27,8 @@ const { connectDb } = await import('../../api/src/config/db.js');
 const { env } = await import('../../api/src/config/env.js');
 const M = await import('../../api/src/models/index.js');
 const { ensureAdmin } = await import('../../api/src/seed/admin.js');
+const { storage } = await import('../../api/src/storage/index.js');
+const { CloudinaryStorage } = await import('../../api/src/storage/CloudinaryStorage.js');
 const requireApi = createRequire(path.join(API, 'package.json'));
 const sharp = requireApi('sharp') as any;
 
@@ -38,7 +40,9 @@ const IMG_SRC = path.join(SEED, 'images');
 const UPLOAD_ROOT = path.resolve(API, env.UPLOAD_DIR);
 const IMG_DEST = path.join(UPLOAD_ROOT, 'seed');
 const MIME: Record<string, string> = { '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.gif': 'image/gif', '.svg': 'image/svg+xml' };
-const urlFor = (name: string) => `${env.PUBLIC_URL.replace(/\/$/, '')}/uploads/seed/${name}`;
+const remoteUrls = new Map<string, string>(); // tên file -> URL Cloudinary (khi đã cấu hình)
+const useCloud = storage instanceof CloudinaryStorage;
+const urlFor = (name: string) => remoteUrls.get(name) ?? `${env.PUBLIC_URL.replace(/\/$/, '')}/uploads/seed/${name}`;
 
 async function seedImages() {
   if (!fs.existsSync(IMG_SRC)) {
@@ -52,6 +56,7 @@ async function seedImages() {
     if (!MIME[ext]) continue;
     const src = path.join(IMG_SRC, name);
     fs.copyFileSync(src, path.join(IMG_DEST, name));
+    if (useCloud) remoteUrls.set(name, (await storage.save(`seed/${name}`, fs.readFileSync(src))).url);
     let width: number | undefined;
     let height: number | undefined;
     if (ext !== '.svg') {

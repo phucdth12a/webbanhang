@@ -19,7 +19,7 @@ const beVietnam = Be_Vietnam_Pro({
 
 export async function generateMetadata(): Promise<Metadata> {
   const s = (await getSettings())?.data.settings;
-  const title = s?.defaultSeo?.metaTitle || s?.siteName || 'Khử Tĩnh Điện';
+  const title = s?.defaultSeo?.metaTitle || s?.siteName || 'Shana Belting';
   const description = s?.defaultSeo?.metaDescription;
   const image = s?.defaultSeo?.ogImage || s?.logo;
   return {

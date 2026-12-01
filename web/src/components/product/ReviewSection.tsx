@@ -63,7 +63,7 @@ export default function ReviewSection({ slug, productName, reviews }: { slug: st
   return (
     <div className="grid gap-10 lg:grid-cols-2">
       <div>
-        <h3 className="mb-4 text-lg font-extrabold text-[#0e2a47]">Đánh giá</h3>
+        <h3 className="mb-4 text-lg font-extrabold text-[#2B2B2B]">Đánh giá</h3>
         {reviews.length === 0 ? (
           <p className="text-slate-500">Chưa có đánh giá nào.</p>
         ) : (
@@ -85,7 +85,7 @@ export default function ReviewSection({ slug, productName, reviews }: { slug: st
       </div>
 
       <div>
-        <h3 className="mb-1 text-lg font-extrabold text-[#0e2a47]">{reviews.length ? 'Viết đánh giá của bạn' : `Hãy là người đầu tiên nhận xét “${productName}”`}</h3>
+        <h3 className="mb-1 text-lg font-extrabold text-[#2B2B2B]">{reviews.length ? 'Viết đánh giá của bạn' : `Hãy là người đầu tiên nhận xét “${productName}”`}</h3>
         {sent ? (
           <p role="status" className="mt-4 rounded-xl bg-green-50 p-5 text-green-800">
             Cảm ơn bạn! Đánh giá sẽ hiển thị sau khi được duyệt.
